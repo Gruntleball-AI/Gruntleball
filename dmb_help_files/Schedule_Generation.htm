@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+<title>Schedule Generation</title>
+<meta content="text/html; charset=utf-8" http-equiv="content-type"/>
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta content="RoboHelp by eHelp Corporation www.ehelp.com" name="generator"/>
+<link href="css/default.css" rel="StyleSheet"/>
+<style title="hcp" type="text/css">
+<!--
+span.hcp1 { font-weight:bold; }
+span.hcp2 { font-weight:normal; }
+img.hcp3 { border-style:none; }
+-->
+</style>
+</head>
+<body>
+<div id="topic_header">
+<div id="topic_header_content">
+<h1>Generating Regular-season Schedules</h1>
+<div id="topic_breadcrumb">
+<a href="Organizer.htm">Organizer</a> ›› <a href="Schedules.htm">Schedules</a> ››
+				</div>
+</div>
+<div id="topic_header_nav">
+<a href="Schedules.htm"><img alt="Parent" src="img/arrow_up.png"/></a>
+<a href="Scheduling_Tools.htm"><img alt="Previous" src="img/arrow_left.png"/></a>
+<a href="Generating_Post-season_Schedules.htm"><img alt="Next" src="img/arrow_right.png"/></a>
+</div>
+<div class="clear"></div>
+</div>
+<p>DMB includes a flexible schedule generator that you can use to build
+ schedules for almost any divisional structure, including inter-league
+ play.</p>
+<p><font color="#000000" style="color: #000000;">To open the schedule editing window, </font>use the
+ <span class="hcp1">View</span><span class="hcp2">&gt;</span><span class="hcp1">Organizer</span><span class="hcp2">
+ command to open the Organizer window, click on the </span><span class="hcp1">Schedules</span><span class="hcp2"> tab, click on the schedule you wish to work
+ with, then click on the </span><span class="hcp1">Modify</span><span class="hcp2"> button. Then click on the </span><span class="hcp1">Tools</span><span class="hcp2"> button and select </span><span class="hcp1">Generate&gt;Regular
+ season schedule</span><span class="hcp2">.</span></p>
+<p><span class="hcp2">DMB displays a two-part form for
+ collecting your schedule generation options. The first page contains the
+ following items:</span></p>
+<p><img border="0" class="hcp3" height="184" src="images/schedgen1.gif" style="width:604px; height:184px;" width="604"/></p>
+<p>Enter the <span class="hcp1">start date</span> you prefer.</p>
+<p>Check the <span class="hcp1">Off days</span> box if you
+ want the generator to build off days into the schedule to simulate the
+ travel days that real-life schedules include. Leave this box unchecked
+ if you want the generator to try to build a schedule without any off days.
+ (It may not be possible to avoid off days for some types of leagues.)</p>
+<p>Enter a value for the <span class="hcp1">Average series
+ length</span> you would like to see. This is a guideline, not a firm rule,
+ because the generator needs the flexibility to generate series of varying
+ lengths to ensure that the right number of games are scheduled between
+ each pair of teams.</p>
+<p>To add some variety to your league's schedule, you can use the <span class="hcp1">Shuffle</span> options of Series and Date.
+ Shuffling by Series randomly shuffles your schedule but will keep all
+ games in each series intact. For example, a three game series that would
+ normally start on Opening Day, could get shuffled to start on the 70th
+ day of the season. The second game of the series would now be scheduled
+ for the 71st day and the third game for the 72nd day.</p>
+<p>Check the <span class="hcp1">All-star break</span> box
+ if you want the generate to insert a gap in the schedule for an all-star
+ game. (DMB doesn't generate the all-star game itself.) Enter the <span class="hcp1">length</span> of the break (in days) and how
+ far into the season (<span class="hcp1">Break pct</span>)
+ you'd like the break to be scheduled.</p>
+<p>Click the Next button to move to the second part of the form:</p>
+<p><img border="0" class="hcp3" height="430" src="images/schedgen2.gif" style="width:604px; height:430px;" width="604"/></p>
+<p>On this form, enter the number of games a team in one division plays
+ teams in the other divisions. The top-left cell contains the number of
+ games each team in the first division should play against other teams
+ in the same division. The second cell on the top row indicates the number
+ of games each team in division one should play against each team in division
+ two. And so on. If you don't want one division playing another, enter
+ zero in the cell for that divisional matchup.</p>
+<p>The divisional matchup grid has eight rows and eight columns. That's
+ because you can generate a schedule for an organization that links two
+ leagues, and each league can have up to four divisions. The bottom part
+ of this window lists the divisions that correspond with each row and column
+ in the grid.</p>
+<p>Suppose you have a league with two six-team divisions. And suppose that
+ you have decided that you want a 162-game schedule, with each team playing
+ 24 games against divisional opponents and 7 games against teams in the
+ other division. Enter 24 in the "1 vs 1" cell, 7 in the "1
+ vs 2" cell and 24 in the "2 vs 2" cell.</p>
+<p>You may need to play around with the numbers before you settle on a
+ set that produce the season length you are looking for. To help you with
+ this, the Games column on this form is continually updated to show how
+ many games each team in a given division would play if you went with the
+ numbers currently entered into the cells. Use the tab key to move from
+ cell to cell and ensure the Games column is updated.</p>
+<p>When you are happy with your selections, click on the <span class="hcp1">Finish</span>
+ button to generate the schedule. DMB closes this options window and displays
+ the generated schedule in the schedule editor window.</p>
+<p><span class="hcp1">Limitations</span></p>
+<p>The schedule generator is designed to apply simple rules like making
+ sure that every team has the same number of home and road games against
+ each opponent. This isn't too hard to accomplish with simple league structures
+ like one division of eight teams and two divisions of six teams.</p>
+<p>In recent years, the addition of inter-league play and the odd divisional
+ structure (three divisions per league with divisions holding 4, 5 or 6
+ teams), the real-life schedule makers have been forced to break all the
+ traditional "rules" of schedule design. In 1999, we had inter-league
+ play (but only for certain divisional matchups) where teams would play
+ home-and-home series against their designated rival but only one series
+ against the other teams in that division. Because one league had 14 teams
+ and the other 16, two teams had to play within their own league while
+ the others were playing inter-league games.</p>
+<p>There is, quite frankly, no chance that the DMB schedule generator can
+ come close to building schedules like the ones in use today, because it's
+ not "trained" to break those traditional rules of schedule design.
+ We added <a href="Schedule_Templates.htm">schedule templates</a> to handle
+ situations like this. And keep in mind that you can save time by generating
+ a schedule that comes close to what you want, then using the <a href="Schedule_Editing.htm">schedule
+ editing commands</a> to adjust that schedule until it's exactly the way
+ you want it.</p>
+<p style="margin-bottom: 0;">You can generate schedules of <span class="hcp1">up
+ to 200 games per team</span>. DMB doesn't permit schedules longer than
+ that because some of the player statistics would begin to overflow their
+ database fields if the season was longer than that. </p>
+<div id="topic_footer">
+<div id="topic_footer_content">
+Copyright © 2023; by Imagine Sports. All Rights Reserved.
+</div>
+</div>
+</body>
+</html>

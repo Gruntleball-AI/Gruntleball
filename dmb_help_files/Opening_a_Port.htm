@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+<title>Opening a Port</title>
+<meta content="text/html; charset=utf-8" http-equiv="content-type"/>
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta content="RoboHelp by eHelp Corporation www.ehelp.com" name="generator"/>
+<link href="css/default.css" rel="StyleSheet"/>
+</head>
+<body>
+<div id="topic_header">
+<div id="topic_header_content">
+<h1>Opening a Port</h1>
+<div id="topic_breadcrumb">
+<a href="NetPlay.htm">NetPlay</a> ››
+				</div>
+</div>
+<div id="topic_header_nav">
+<a href="NetPlay.htm"><img alt="Parent" src="img/arrow_up.png"/></a>
+<a href="Firewalls.htm"><img alt="Previous" src="img/arrow_left.png"/></a>
+<a href="The_NetPlay_Window.htm"><img alt="Next" src="img/arrow_right.png"/></a>
+</div>
+<div class="clear"></div>
+</div>
+<p>One way to receive connections while retaining the protection of a firewall
+ is to open a specific port and leave all other ports closed.</p>
+<p>A port is simply a mechanism used by networking software to direct different
+ types of internet traffic to different parts of your system. For example,
+ there's a standard port for browsing the web, another for email, a third
+ for file transfers, and so on.</p>
+<p>Each port is identified by a number. A block of low numbers is reserved
+ for the standard ports. Higher numbers are available for other application
+ developers. The Internet Assigned Numbers Authority (IANA) maintains a
+ web site with a complete list of all of the standard port numbers and
+ an incomplete list of the nonstandard port numbers that are used by other
+ applications.</p>
+<p>Diamond Mind Baseball uses <span style="font-weight: bold;">port 32158</span>.
+ We chose this number in part because the IANA site shows that it is available.
+ Application developers are not required to register their port numbers
+ with IANA, so this doesn't guarantee that you're not running another application
+ that is also using this port number. If so, you may encounter a conflict,
+ but we believe this is highly unlikely.</p>
+<p>If you have a firewall installed and you wish to host a NetPlay session,
+ see if your firewall provides a way to open the DMB port. Based on our
+ experience with a few of the firewall products in the market today, we
+ have found this to be a simple process. When the port is opened, you should
+ have no trouble receiving connections from remote users.</p>
+<p style="margin-bottom: 0;">Some hackers attack certain standard ports,
+ but others use programs that scan all ports on a computer to find a way
+ to get through. If you close the Diamond Mind Baseball port after your
+ NetPlay session has ended, you minimize the risk that someone might use
+ this open port to gain access to your computer. </p>
+<div id="topic_footer">
+<div id="topic_footer_content">
+Copyright © 2023; by Imagine Sports. All Rights Reserved.
+</div>
+</div>
+</body>
+</html>

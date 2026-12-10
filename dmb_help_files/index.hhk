@@ -1,0 +1,3541 @@
+<!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML//EN">
+<HTML>
+<HEAD>
+<meta name="GENERATOR" content="Microsoft&reg; HTML Help Workshop 4.1">
+<!-- Sitemap 1.0 -->
+</HEAD><BODY>
+<UL>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="activate">
+		<param name="Name" value="Rosters">
+		<param name="Local" value="Viewing%20the%20Roster%20and%20Manager.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Activate playing time limits">
+		<param name="Name" value="Leagues: Playing Time Limits">
+		<param name="Local" value="Leagues__Playing_Time_Limits.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="active database">
+		<param name="Name" value="Importing a Team">
+		<param name="Local" value="Importing_a_Team.htm">
+		<param name="Name" value="Installing a League Database">
+		<param name="Local" value="Installing_a_League_Database.htm">
+		<param name="Name" value="Creating a League Database">
+		<param name="Local" value="Creating_a_League_Database.htm">
+		<param name="Name" value="Exporting Statistics">
+		<param name="Local" value="Exporting_Statistics.htm">
+		<param name="Name" value="Importing Statistics">
+		<param name="Local" value="Importing_Statistics.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="active roster">
+		<param name="Name" value="Rosters">
+		<param name="Local" value="Viewing%20the%20Roster%20and%20Manager.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Advanced Tutorial">
+		<param name="Name" value="Tutorial Overview">
+		<param name="Local" value="Tutorial%20Overview.htm">
+		<param name="Name" value="Advanced Tutorial Setup">
+		<param name="Local" value="Advanced%20Tutorial%20Setup.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="all teams">
+		<param name="Name" value="Reporting Options Overview">
+		<param name="Local" value="Reporting_Options_Overview.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="arrange">
+		<param name="Name" value="Rosters">
+		<param name="Local" value="Viewing%20the%20Roster%20and%20Manager.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="as-played">
+		<param name="Name" value="Overview of Schedules">
+		<param name="Local" value="Overview_of_Schedules.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="as-scheduled">
+		<param name="Name" value="Overview of Schedules">
+		<param name="Local" value="Overview_of_Schedules.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="AutoDraft">
+		<param name="Name" value="Computer Picks">
+		<param name="Local" value="Computer_Picks.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="autoplay">
+		<param name="Name" value="Saved Lineups">
+		<param name="Local" value="Saved_Lineups.htm">
+		<param name="Name" value="Overview of Games">
+		<param name="Local" value="Overview_of_Scheduled_and_Exhibition_Games.htm">
+		<param name="Name" value="Scheduled game window">
+		<param name="Local" value="Scheduled_game_window.htm">
+		<param name="Name" value="Starting scheduled games">
+		<param name="Local" value="Starting_scheduled_games.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="backup">
+		<param name="Name" value="What is a Database?">
+		<param name="Local" value="What_is_a_Database.htm">
+		<param name="Name" value="Backing Up Your Data">
+		<param name="Local" value="Backing%20Up%20Your%20Data.htm">
+		<param name="Name" value="Restoring Your Data">
+		<param name="Local" value="Restoring%20Your%20Data.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="balk rating">
+		<param name="Name" value="Players: Pitching Ratings">
+		<param name="Local" value="Players_Pitching_Ratings.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="ballpark">
+		<param name="Name" value="Overview of Parks">
+		<param name="Local" value="Overview_of_Parks.htm">
+		<param name="Name" value="Creating a New Park">
+		<param name="Local" value="Creating_a_New_Park.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="baserunning">
+		<param name="Name" value="Advanced Tutorial Setup">
+		<param name="Local" value="Advanced%20Tutorial%20Setup.htm">
+		<param name="Name" value="Baserunning Decisions">
+		<param name="Local" value="Baserunning_Decisions.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Basic Tutorial">
+		<param name="Name" value="Tutorial Overview">
+		<param name="Local" value="Tutorial%20Overview.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="bats">
+		<param name="Name" value="Players: General information">
+		<param name="Local" value="Player_general_info.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="batter-by-batter mode">
+		<param name="Name" value="Other Options">
+		<param name="Local" value="Other_Options.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="batting order">
+		<param name="Name" value="Batting Order">
+		<param name="Local" value="Batting_Order.htm">
+		<param name="Name" value="Saved Lineups">
+		<param name="Local" value="Saved_Lineups.htm">
+		<param name="Name" value="Manager profile generator">
+		<param name="Local" value="Manager_profile_generator.htm">
+		<param name="Name" value="Lineups Window Layout and Tools">
+		<param name="Local" value="Lineups_Window_Layout_and_Tools.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="batting splits">
+		<param name="Name" value="Players: Real-life Statistics">
+		<param name="Local" value="Player_Real-life_Statistics.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="batting statistics">
+		<param name="Name" value="Players: Real-life Statistics">
+		<param name="Local" value="Player_Real-life_Statistics.htm">
+		<param name="Name" value="Player Profiles">
+		<param name="Local" value="Player_Profiles.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="bench">
+		<param name="Name" value="The Benches">
+		<param name="Local" value="The_benches.htm">
+		<param name="Name" value="Warmups and Substitutions">
+		<param name="Local" value="Warmups_and_Substitutions.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="blank column">
+		<param name="Name" value="Adding a New Data Column">
+		<param name="Local" value="Adding_a_New_Data_Column.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="boxscore">
+		<param name="Name" value="The Boxscore and Scorecard Tabs">
+		<param name="Local" value="The%20Boxscore%20and%20Scorecard%20Tabs.htm">
+		<param name="Name" value="Sample Boxscore">
+		<param name="Local" value="Sample_Boxscore.htm">
+		<param name="Name" value="Saving Game Data">
+		<param name="Local" value="Saving_Game_Data.htm">
+		<param name="Name" value="Converting Databases">
+		<param name="Local" value="Converting_Databases.htm">
+		<param name="Name" value="Leagues: Rules and Options">
+		<param name="Local" value="League_rules_and_options.htm">
+		<param name="Name" value="Scheduled game window">
+		<param name="Local" value="Scheduled_game_window.htm">
+		<param name="Name" value="Special Events">
+		<param name="Local" value="Special_Events.htm">
+		<param name="Name" value="Game Window">
+		<param name="Local" value="Game_Window.htm">
+		<param name="Name" value="Other Options">
+		<param name="Local" value="Other_Options.htm">
+		<param name="Name" value="Exporting a League Database">
+		<param name="Local" value="Exporting_a_League_Database.htm">
+		<param name="Name" value="Restarting a Season">
+		<param name="Local" value="Restarting_a_Season.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="boxscore format">
+		<param name="Name" value="Leagues: Rules and Options">
+		<param name="Local" value="League_rules_and_options.htm">
+		<param name="Name" value="Exhibition Game Options">
+		<param name="Local" value="Exhibition_game_options.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="bullpen warmup rule">
+		<param name="Name" value="Game Options">
+		<param name="Local" value="Quick%20Tutorial.htm">
+		<param name="Name" value="Leagues: Rules and Options">
+		<param name="Local" value="League_rules_and_options.htm">
+		<param name="Name" value="Exhibition Game Options">
+		<param name="Local" value="Exhibition_game_options.htm">
+		<param name="Name" value="Bullpen Warmup Rule">
+		<param name="Local" value="Bullpen_Warmup_Rule.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Bullpens">
+		<param name="Name" value="The Diamond">
+		<param name="Local" value="The%20Diamond.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="bunt">
+		<param name="Name" value="Tendencies">
+		<param name="Local" value="Tendencies.htm">
+		<param name="Name" value="Offense Tactics">
+		<param name="Local" value="Offense_Tactics.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="bunt for hit">
+		<param name="Name" value="Players: Offensive Ratings">
+		<param name="Local" value="Players_Offensive_Ratings.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="bunt rating">
+		<param name="Name" value="Players: Offensive Ratings">
+		<param name="Local" value="Players_Offensive_Ratings.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="calendar">
+		<param name="Name" value="Play Date">
+		<param name="Local" value="Play_Date.htm">
+		<param name="Name" value="Scheduled game window">
+		<param name="Local" value="Scheduled_game_window.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="catcher fatigue">
+		<param name="Name" value="Catcher fatigue">
+		<param name="Local" value="Catcher_fatigue.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="challenge hitter">
+		<param name="Name" value="Pitching Tactics">
+		<param name="Local" value="Pitching_Tactics.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="chat">
+		<param name="Name" value="NetPlay Overview">
+		<param name="Local" value="NetPlay_Overview.htm">
+		<param name="Name" value="Chatting Before or After a Game">
+		<param name="Local" value="Chatting_Before_or_After_a_Game.htm">
+		<param name="Name" value="Chatting During a Game">
+		<param name="Local" value="Chatting_During_a_Game.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="closer">
+		<param name="Name" value="Pitching Chart">
+		<param name="Local" value="Pitching_Chart.htm">
+		<param name="Name" value="Tendencies">
+		<param name="Local" value="Tendencies.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="clutch rating">
+		<param name="Name" value="Players: Offensive Ratings">
+		<param name="Local" value="Players_Offensive_Ratings.htm">
+		<param name="Name" value="Leagues: Rules and Options">
+		<param name="Local" value="League_rules_and_options.htm">
+		<param name="Name" value="Clutch and Jam Ratings">
+		<param name="Local" value="Clutch_and_Jam_Ratings.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="clutch rating system">
+		<param name="Name" value="Leagues: Rules and Options">
+		<param name="Local" value="League_rules_and_options.htm">
+		<param name="Name" value="Clutch and Jam Ratings">
+		<param name="Local" value="Clutch_and_Jam_Ratings.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="collision">
+		<param name="Name" value="Leagues: Rules and Options">
+		<param name="Local" value="League_rules_and_options.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="color commentary">
+		<param name="Name" value="Exhibition Game Options">
+		<param name="Local" value="Exhibition_game_options.htm">
+		<param name="Name" value="Scheduled Game Options">
+		<param name="Local" value="Scheduled_Game_Options.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Colors">
+		<param name="Name" value="Game view preferences">
+		<param name="Local" value="Game_view_preferences.htm">
+		</OBJECT>
+	<UL>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="setting preferences">
+			<param name="Name" value="Color and Text">
+			<param name="Local" value="Color%20and%20Text.htm">
+			<param name="Name" value="Game view preferences">
+			<param name="Local" value="Game_view_preferences.htm">
+			</OBJECT>
+	</UL>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="column">
+		<param name="Name" value="Creating Custom Reports">
+		<param name="Local" value="Custom_Reports.htm">
+		</OBJECT>
+	<UL>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="blank">
+			<param name="Name" value="Adding a New Data Column">
+			<param name="Local" value="Adding_a_New_Data_Column.htm">
+			</OBJECT>
+	</UL>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Commissioner">
+		<param name="Name" value="Transfers: Overview">
+		<param name="Local" value="Transfers_Overview.htm">
+		<param name="Name" value="Setting up the League">
+		<param name="Local" value="Setting_up_the_League.htm">
+		<param name="Name" value="Exporting a League Database">
+		<param name="Local" value="Exporting_a_League_Database.htm">
+		<param name="Name" value="Installing a League Database">
+		<param name="Local" value="Installing_a_League_Database.htm">
+		<param name="Name" value="Creating a League Database">
+		<param name="Local" value="Creating_a_League_Database.htm">
+		<param name="Name" value="Exporting Statistics">
+		<param name="Local" value="Exporting_Statistics.htm">
+		<param name="Name" value="Importing Statistics">
+		<param name="Local" value="Importing_Statistics.htm">
+		<param name="Name" value="Updating Streaks and Usages">
+		<param name="Local" value="Updating_Streaks_and_Usages.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Computer">
+		<param name="Name" value="Managers: Human or Computer">
+		<param name="Local" value="Managers_Human_or_Computer.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="computer general manager">
+		<param name="Name" value="Overview of Drafts">
+		<param name="Local" value="Overview_of_Drafts.htm">
+		<param name="Name" value="Computer Picks">
+		<param name="Local" value="Computer_Picks.htm">
+		<param name="Name" value="Drafting and Manager Profiles">
+		<param name="Local" value="Drafting_and_Manager_Profiles.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="computer manager">
+		<param name="Name" value="Tutorial Overview">
+		<param name="Local" value="Tutorial%20Overview.htm">
+		<param name="Name" value="Lineup Overview">
+		<param name="Local" value="Lineup_Overview.htm">
+		<param name="Name" value="Overview of Rosters and Profiles">
+		<param name="Local" value="Overview_of_Rosters_and_Profiles.htm">
+		<param name="Name" value="What is a Manager Profile?">
+		<param name="Local" value="What_is_a_Manager_Profile_.htm">
+		<param name="Name" value="Pitching Chart">
+		<param name="Local" value="Pitching_Chart.htm">
+		<param name="Name" value="Depth Charts">
+		<param name="Local" value="Depth_Charts.htm">
+		<param name="Name" value="Tendencies">
+		<param name="Local" value="Tendencies.htm">
+		<param name="Name" value="Saved lineups page">
+		<param name="Local" value="Saved_lineups_page.htm">
+		<param name="Name" value="Tendencies page">
+		<param name="Local" value="Tendencies_page.htm">
+		<param name="Name" value="Selecting a Starting Pitcher">
+		<param name="Local" value="Selecting_a_Starting_Pitcher.htm">
+		<param name="Name" value="Selecting the Lineup">
+		<param name="Local" value="Selecting_the_Lineup.htm">
+		<param name="Name" value="Baserunning Decisions">
+		<param name="Local" value="Baserunning_Decisions.htm">
+		<param name="Name" value="Other Options">
+		<param name="Local" value="Other_Options.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="connecting">
+		<param name="Name" value="Connecting to the Host">
+		<param name="Local" value="Connecting_to_the_Host.htm">
+		<param name="Name" value="Disconnecting">
+		<param name="Local" value="Disconnecting.htm">
+		<param name="Name" value="If the Connection is Dropped">
+		<param name="Local" value="If_the_Connection_is_Dropped.htm">
+		<param name="Name" value="Firewalls">
+		<param name="Local" value="Firewalls.htm">
+		<param name="Name" value="Finding Your IP Address">
+		<param name="Local" value="Finding_Your_IP_Address.htm">
+		<param name="Name" value="Opening a Port">
+		<param name="Local" value="Opening_a_Port.htm">
+		<param name="Name" value="Preparing to Host a NetPlay Session">
+		<param name="Local" value="Preparing_to_Host_a_NetPlay_Session.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="contract information">
+		<param name="Name" value="Player Profiles">
+		<param name="Local" value="Player_Profiles.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="conversion">
+		<param name="Name" value="What is a Database?">
+		<param name="Local" value="What_is_a_Database.htm">
+		<param name="Name" value="Converting Databases">
+		<param name="Local" value="Converting_Databases.htm">
+		<param name="Name" value="Changing the Active Database">
+		<param name="Local" value="Changing%20the%20Active%20Database.htm">
+		<param name="Name" value="Adding a Database">
+		<param name="Local" value="Adding%20A%20Database.htm">
+		<param name="Name" value="Installing a Season Disk">
+		<param name="Local" value="Installing_a_season_disk.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Copying">
+		<param name="Name" value="Copying a Database">
+		<param name="Local" value="Copying%20a%20Database.htm">
+		</OBJECT>
+	<UL>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Existing">
+			<param name="Name" value="Copying a Database">
+			<param name="Local" value="Copying%20a%20Database.htm">
+			</OBJECT>
+	</UL>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Copyright">
+		<param name="Name" value="Transfers: Overview">
+		<param name="Local" value="Transfers_Overview.htm">
+		<param name="Name" value="Player Picture Images">
+		<param name="Local" value="Player_Picture_Images.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="count">
+		<param name="Name" value="The Diamond">
+		<param name="Local" value="The%20Diamond.htm">
+		<param name="Name" value="Players: DMB Statistics">
+		<param name="Local" value="Players_DMB_Statistics.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="create">
+		<param name="Name" value="Creating a New League">
+		<param name="Local" value="Creating_a_New_League.htm">
+		<param name="Name" value="Creating a New Organization">
+		<param name="Local" value="Creating_a_New_Organization.htm">
+		</OBJECT>
+	<UL>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="database">
+			<param name="Name" value="What is a Database?">
+			<param name="Local" value="What_is_a_Database.htm">
+			<param name="Name" value="Creating a New Database">
+			<param name="Local" value="Creating%20a%20New%20Database.htm">
+			</OBJECT>
+	</UL>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Ctrl-click">
+		<param name="Name" value="Selecting Multiple Items in a List">
+		<param name="Local" value="selecting_multiple_items.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Ctrl key">
+		<param name="Name" value="Selecting Multiple Items in a List">
+		<param name="Local" value="selecting_multiple_items.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="current batter">
+		<param name="Name" value="Batters">
+		<param name="Local" value="Batters.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="current pitcher">
+		<param name="Name" value="Pitchers">
+		<param name="Local" value="Pitchers.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="custom report">
+		<param name="Name" value="Overview of Reports">
+		<param name="Local" value="Overview_of_Reports.htm">
+		<param name="Name" value="Generating Reports">
+		<param name="Local" value="Generating_Reports.htm">
+		<param name="Name" value="Creating Custom Reports">
+		<param name="Local" value="Custom_Reports.htm">
+		<param name="Name" value="Adding a New Data Column">
+		<param name="Local" value="Adding_a_New_Data_Column.htm">
+		<param name="Name" value="Memorized Reports">
+		<param name="Local" value="Memorized_Reports.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Cxl">
+		<param name="Name" value="Scheduled game window">
+		<param name="Local" value="Scheduled_game_window.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="database">
+		<param name="Name" value="What is a Database?">
+		<param name="Local" value="What_is_a_Database.htm">
+		<param name="Name" value="Converting Databases">
+		<param name="Local" value="Converting_Databases.htm">
+		<param name="Name" value="Installing a Season Disk">
+		<param name="Local" value="Installing_a_season_disk.htm">
+		<param name="Name" value="Migrating a Database">
+		<param name="Local" value="Migrating%20a%20Database.htm">
+		<param name="Name" value="Backing Up Your Data">
+		<param name="Local" value="Backing%20Up%20Your%20Data.htm">
+		<param name="Name" value="Importing a Team">
+		<param name="Local" value="Importing_a_Team.htm">
+		<param name="Name" value="Importing a Park">
+		<param name="Local" value="Importing_a_Park.htm">
+		<param name="Name" value="Importing a Player">
+		<param name="Local" value="Importing_a_Player.htm">
+		<param name="Name" value="Leagues: Overview">
+		<param name="Local" value="Leagues_Overview.htm">
+		<param name="Name" value="Transfers: Overview">
+		<param name="Local" value="Transfers_Overview.htm">
+		<param name="Name" value="Installing a League Database">
+		<param name="Local" value="Installing_a_League_Database.htm">
+		<param name="Name" value="Creating a League Database">
+		<param name="Local" value="Creating_a_League_Database.htm">
+		<param name="Name" value="Rebuilding Database Indices">
+		<param name="Local" value="Rebuilding_Database_Indices.htm">
+		</OBJECT>
+	<UL>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="active">
+			<param name="Name" value="What is a Database?">
+			<param name="Local" value="What_is_a_Database.htm">
+			<param name="Name" value="Converting Databases">
+			<param name="Local" value="Converting_Databases.htm">
+			<param name="Name" value="Removing a Database">
+			<param name="Local" value="Removing%20a%20Database.htm">
+			<param name="Name" value="Backing Up Your Data">
+			<param name="Local" value="Backing%20Up%20Your%20Data.htm">
+			<param name="Name" value="Restoring Your Data">
+			<param name="Local" value="Restoring%20Your%20Data.htm">
+			</OBJECT>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="add reference to">
+			<param name="Name" value="What is a Database?">
+			<param name="Local" value="What_is_a_Database.htm">
+			<param name="Name" value="Adding a Database">
+			<param name="Local" value="Adding%20A%20Database.htm">
+			</OBJECT>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="backup">
+			<param name="Name" value="What is a Database?">
+			<param name="Local" value="What_is_a_Database.htm">
+			<param name="Name" value="Backing Up Your Data">
+			<param name="Local" value="Backing%20Up%20Your%20Data.htm">
+			<param name="Name" value="Restoring Your Data">
+			<param name="Local" value="Restoring%20Your%20Data.htm">
+			</OBJECT>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="changing the active">
+			<param name="Name" value="What is a Database?">
+			<param name="Local" value="What_is_a_Database.htm">
+			<param name="Name" value="Changing the Active Database">
+			<param name="Local" value="Changing%20the%20Active%20Database.htm">
+			</OBJECT>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="conversion">
+			<param name="Name" value="What is a Database?">
+			<param name="Local" value="What_is_a_Database.htm">
+			<param name="Name" value="Converting Databases">
+			<param name="Local" value="Converting_Databases.htm">
+			<param name="Name" value="Changing the Active Database">
+			<param name="Local" value="Changing%20the%20Active%20Database.htm">
+			<param name="Name" value="Adding a Database">
+			<param name="Local" value="Adding%20A%20Database.htm">
+			<param name="Name" value="Installing a Season Disk">
+			<param name="Local" value="Installing_a_season_disk.htm">
+			</OBJECT>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="copy">
+			<param name="Name" value="Copying a Database">
+			<param name="Local" value="Copying%20a%20Database.htm">
+			</OBJECT>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="create">
+			<param name="Name" value="What is a Database?">
+			<param name="Local" value="What_is_a_Database.htm">
+			<param name="Name" value="Creating a New Database">
+			<param name="Local" value="Creating%20a%20New%20Database.htm">
+			</OBJECT>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="migrate">
+			<param name="Name" value="What is a Database?">
+			<param name="Local" value="What_is_a_Database.htm">
+			<param name="Name" value="Migrating a Database">
+			<param name="Local" value="Migrating%20a%20Database.htm">
+			</OBJECT>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="remove">
+			<param name="Name" value="What is a Database?">
+			<param name="Local" value="What_is_a_Database.htm">
+			<param name="Name" value="Removing a Database">
+			<param name="Local" value="Removing%20a%20Database.htm">
+			</OBJECT>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="restore">
+			<param name="Name" value="What is a Database?">
+			<param name="Local" value="What_is_a_Database.htm">
+			</OBJECT>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="version">
+			<param name="Name" value="Converting Databases">
+			<param name="Local" value="Converting_Databases.htm">
+			</OBJECT>
+	</UL>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="defensive position">
+		<param name="Name" value="Lineups Window Layout and Tools">
+		<param name="Local" value="Lineups_Window_Layout_and_Tools.htm">
+		<param name="Name" value="Selecting the Lineup">
+		<param name="Local" value="Selecting_the_Lineup.htm">
+		<param name="Name" value="Lineup Selection Making Substitutions During a Game">
+		<param name="Local" value="Lineup_Selection_Making_Substitutions_During_a_Game.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="defensive ratings">
+		<param name="Name" value="Players: Defensive Ratings">
+		<param name="Local" value="Players_Defensive_Ratings.htm">
+		<param name="Name" value="Creating a New Player">
+		<param name="Local" value="Creating%20a%20New%20Player.htm">
+		<param name="Name" value="Player Profiles">
+		<param name="Local" value="Player_Profiles.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="defensive replacement">
+		<param name="Name" value="Depth Charts">
+		<param name="Local" value="Depth_Charts.htm">
+		<param name="Name" value="Depth charts page">
+		<param name="Local" value="Depth_charts_page.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="defensive tactics">
+		<param name="Name" value="Managers">
+		<param name="Local" value="Managers.htm">
+		<param name="Name" value="Defensive Tactics">
+		<param name="Local" value="Defensive_Tactics.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="demote">
+		<param name="Name" value="Rosters">
+		<param name="Local" value="Viewing%20the%20Roster%20and%20Manager.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="depth chart">
+		<param name="Name" value="Saved Lineups">
+		<param name="Local" value="Saved_Lineups.htm">
+		<param name="Name" value="Depth Charts">
+		<param name="Local" value="Depth_Charts.htm">
+		<param name="Name" value="Saved lineups page">
+		<param name="Local" value="Saved_lineups_page.htm">
+		<param name="Name" value="Depth charts page">
+		<param name="Local" value="Depth_charts_page.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="designated hitter">
+		<param name="Name" value="Leagues: Rules and Options">
+		<param name="Local" value="League_rules_and_options.htm">
+		<param name="Name" value="Eras General Information">
+		<param name="Local" value="Eras_General_Information.htm">
+		<param name="Name" value="Exhibition Game Options">
+		<param name="Local" value="Exhibition_game_options.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="designated hitter rule">
+		<param name="Name" value="Game Options">
+		<param name="Local" value="Quick%20Tutorial.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="diamond">
+		<param name="Name" value="The Diamond">
+		<param name="Local" value="The%20Diamond.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Diamond Mind's weather">
+		<param name="Name" value="Modify Weather">
+		<param name="Local" value="Modify_Weather.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="dimensions">
+		<param name="Name" value="The Diamond">
+		<param name="Local" value="The%20Diamond.htm">
+		<param name="Name" value="Overview of Parks">
+		<param name="Local" value="Overview_of_Parks.htm">
+		<param name="Name" value="Parks Physical Information">
+		<param name="Local" value="Parks_Physical_Information.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="disable">
+		<param name="Name" value="Rosters">
+		<param name="Local" value="Viewing%20the%20Roster%20and%20Manager.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="disabled list">
+		<param name="Name" value="Rosters">
+		<param name="Local" value="Viewing%20the%20Roster%20and%20Manager.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="distance">
+		<param name="Name" value="The Diamond">
+		<param name="Local" value="The%20Diamond.htm">
+		<param name="Name" value="Overview of Parks">
+		<param name="Local" value="Overview_of_Parks.htm">
+		<param name="Name" value="Parks Physical Information">
+		<param name="Local" value="Parks_Physical_Information.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="division">
+		<param name="Name" value="Leagues: League teams">
+		<param name="Local" value="Leagues_teams_tab.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="double switch">
+		<param name="Name" value="Tendencies">
+		<param name="Local" value="Tendencies.htm">
+		<param name="Name" value="Player Tendencies">
+		<param name="Local" value="Player_Tendencies_Expl.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="draft">
+		<param name="Name" value="Overview of Drafts">
+		<param name="Local" value="Overview_of_Drafts.htm">
+		<param name="Name" value="Draft Preparation">
+		<param name="Local" value="Draft_Preparation.htm">
+		<param name="Name" value="Creating a Draft">
+		<param name="Local" value="Creating_a_Draft.htm">
+		<param name="Name" value="Draft window">
+		<param name="Local" value="Draft_window.htm">
+		<param name="Name" value="Setting the draft order">
+		<param name="Local" value="Setting_the_draft_order.htm">
+		<param name="Name" value="Working with draft picks">
+		<param name="Local" value="Working_with_draft_picks.htm">
+		<param name="Name" value="Manual picks">
+		<param name="Local" value="Manual_picks.htm">
+		<param name="Name" value="Computer Picks">
+		<param name="Local" value="Computer_Picks.htm">
+		<param name="Name" value="Drafting and Manager Profiles">
+		<param name="Local" value="Drafting_and_Manager_Profiles.htm">
+		<param name="Name" value="Resuming a Draft">
+		<param name="Local" value="Resuming_a_Draft.htm">
+		<param name="Name" value="Deleting a Draft">
+		<param name="Local" value="Deleting_a_Draft.htm">
+		<param name="Name" value="Manager profile generator">
+		<param name="Local" value="Manager_profile_generator.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="draft order">
+		<param name="Name" value="Overview of Drafts">
+		<param name="Local" value="Overview_of_Drafts.htm">
+		<param name="Name" value="Creating a Draft">
+		<param name="Local" value="Creating_a_Draft.htm">
+		<param name="Name" value="Draft window">
+		<param name="Local" value="Draft_window.htm">
+		<param name="Name" value="Setting the draft order">
+		<param name="Local" value="Setting_the_draft_order.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="draft pick">
+		<param name="Name" value="Overview of Drafts">
+		<param name="Local" value="Overview_of_Drafts.htm">
+		<param name="Name" value="Draft window">
+		<param name="Local" value="Draft_window.htm">
+		<param name="Name" value="Working with draft picks">
+		<param name="Local" value="Working_with_draft_picks.htm">
+		<param name="Name" value="Manual picks">
+		<param name="Local" value="Manual_picks.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="drag-and-drop">
+		<param name="Name" value="Pitching">
+		<param name="Local" value="Pitching.htm">
+		<param name="Name" value="Saved lineups page">
+		<param name="Local" value="Saved_lineups_page.htm">
+		<param name="Name" value="Selecting a Starting Pitcher">
+		<param name="Local" value="Selecting_a_Starting_Pitcher.htm">
+		<param name="Name" value="Selecting the Lineup">
+		<param name="Local" value="Selecting_the_Lineup.htm">
+		<param name="Name" value="Lineup Selection Making Substitutions During a Game">
+		<param name="Local" value="Lineup_Selection_Making_Substitutions_During_a_Game.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="durability">
+		<param name="Name" value="Eras Rates">
+		<param name="Local" value="Eras_Rates.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="durability rating">
+		<param name="Name" value="Players: Pitching Ratings">
+		<param name="Local" value="Players_Pitching_Ratings.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="effective date">
+		<param name="Name" value="Rosters">
+		<param name="Local" value="Viewing%20the%20Roster%20and%20Manager.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="era">
+		<param name="Name" value="Converting Databases">
+		<param name="Local" value="Converting_Databases.htm">
+		<param name="Name" value="Importing a Team">
+		<param name="Local" value="Importing_a_Team.htm">
+		<param name="Name" value="Creating a New Player">
+		<param name="Local" value="Creating%20a%20New%20Player.htm">
+		<param name="Name" value="Leagues: General information">
+		<param name="Local" value="Leagues_general_info.htm">
+		<param name="Name" value="Creating a New League">
+		<param name="Local" value="Creating_a_New_League.htm">
+		<param name="Name" value="Overview of Eras">
+		<param name="Local" value="Eras_overview.htm">
+		<param name="Name" value="Eras General Information">
+		<param name="Local" value="Eras_General_Information.htm">
+		<param name="Name" value="Eras Rates">
+		<param name="Local" value="Eras_Rates.htm">
+		<param name="Name" value="Creating a New Era">
+		<param name="Local" value="Creating_a_New_Era.htm">
+		<param name="Name" value="Importing an Era">
+		<param name="Local" value="Importing_an_Era.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="error rate">
+		<param name="Name" value="Players: Defensive Ratings">
+		<param name="Local" value="Players_Defensive_Ratings.htm">
+		<param name="Name" value="Overview of Eras">
+		<param name="Local" value="Eras_overview.htm">
+		<param name="Name" value="Eras Rates">
+		<param name="Local" value="Eras_Rates.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Esc key">
+		<param name="Name" value="Popup Menus">
+		<param name="Local" value="Popup_Menus.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="event table">
+		<param name="Name" value="Modifying a Player">
+		<param name="Local" value="Modifying_a_Player.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="exhibition game">
+		<param name="Name" value="Tutorial Overview">
+		<param name="Local" value="Tutorial%20Overview.htm">
+		<param name="Name" value="Game Options">
+		<param name="Local" value="Quick%20Tutorial.htm">
+		<param name="Name" value="Overview of Games">
+		<param name="Local" value="Overview_of_Scheduled_and_Exhibition_Games.htm">
+		<param name="Name" value="Exhibition Game Options">
+		<param name="Local" value="Exhibition_game_options.htm">
+		<param name="Name" value="Managers: Human or Computer">
+		<param name="Local" value="Managers_Human_or_Computer.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="export">
+		<param name="Name" value="Scheduling Tools">
+		<param name="Local" value="Scheduling_Tools.htm">
+		<param name="Name" value="Importing and Exporting Schedules">
+		<param name="Local" value="Importing_and_Exporting_Schedules.htm">
+		<param name="Name" value="Exporting a League Database">
+		<param name="Local" value="Exporting_a_League_Database.htm">
+		<param name="Name" value="Installing a League Database">
+		<param name="Local" value="Installing_a_League_Database.htm">
+		<param name="Name" value="Creating a League Database">
+		<param name="Local" value="Creating_a_League_Database.htm">
+		<param name="Name" value="Exporting Statistics">
+		<param name="Local" value="Exporting_Statistics.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="farm">
+		<param name="Name" value="Rosters">
+		<param name="Local" value="Viewing%20the%20Roster%20and%20Manager.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Fastball">
+		<param name="Name" value="Players: Pitcher Profile">
+		<param name="Local" value="Players__Pitcher_Profile.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="fatigue">
+		<param name="Name" value="Catcher fatigue">
+		<param name="Local" value="Catcher_fatigue.htm">
+		<param name="Name" value="Players: Pitching Ratings">
+		<param name="Local" value="Players_Pitching_Ratings.htm">
+		</OBJECT>
+	<UL>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="catcher">
+			<param name="Name" value="Catcher fatigue">
+			<param name="Local" value="Catcher_fatigue.htm">
+			</OBJECT>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="pitcher">
+			<param name="Name" value="Players: Pitching Ratings">
+			<param name="Local" value="Players_Pitching_Ratings.htm">
+			</OBJECT>
+	</UL>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="fence height">
+		<param name="Name" value="The Diamond">
+		<param name="Local" value="The%20Diamond.htm">
+		<param name="Name" value="Parks Physical Information">
+		<param name="Local" value="Parks_Physical_Information.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="fielding ratings">
+		<param name="Name" value="Players: Defensive Ratings">
+		<param name="Local" value="Players_Defensive_Ratings.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="fielding statistics">
+		<param name="Name" value="Players: Real-life Statistics">
+		<param name="Local" value="Player_Real-life_Statistics.htm">
+		<param name="Name" value="Creating a New Player">
+		<param name="Local" value="Creating%20a%20New%20Player.htm">
+		<param name="Name" value="Player Profiles">
+		<param name="Local" value="Player_Profiles.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="firewall">
+		<param name="Name" value="Firewalls">
+		<param name="Local" value="Firewalls.htm">
+		<param name="Name" value="NetPlay Overview">
+		<param name="Local" value="NetPlay_Overview.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="folder">
+		<param name="Name" value="What is a Database?">
+		<param name="Local" value="What_is_a_Database.htm">
+		<param name="Name" value="Creating a New Database">
+		<param name="Local" value="Creating%20a%20New%20Database.htm">
+		<param name="Name" value="Copying a Database">
+		<param name="Local" value="Copying%20a%20Database.htm">
+		<param name="Name" value="Exporting a League Database">
+		<param name="Local" value="Exporting_a_League_Database.htm">
+		<param name="Name" value="Exporting Statistics">
+		<param name="Local" value="Exporting_Statistics.htm">
+		<param name="Name" value="Importing Statistics">
+		<param name="Local" value="Importing_Statistics.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="font">
+		<param name="Name" value="Color and Text">
+		<param name="Local" value="Color%20and%20Text.htm">
+		<param name="Name" value="Scheduled Game Options">
+		<param name="Local" value="Scheduled_Game_Options.htm">
+		<param name="Name" value="Exhibition Game Options">
+		<param name="Local" value="Exhibition_game_options.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="free agent">
+		<param name="Name" value="Creating a New Player">
+		<param name="Local" value="Creating%20a%20New%20Player.htm">
+		<param name="Name" value="Overview of Drafts">
+		<param name="Local" value="Overview_of_Drafts.htm">
+		<param name="Name" value="Draft Preparation">
+		<param name="Local" value="Draft_Preparation.htm">
+		<param name="Name" value="Draft window">
+		<param name="Local" value="Draft_window.htm">
+		<param name="Name" value="Manual picks">
+		<param name="Local" value="Manual_picks.htm">
+		<param name="Name" value="Rosters">
+		<param name="Local" value="Viewing%20the%20Roster%20and%20Manager.htm">
+		<param name="Name" value="Releasing Players">
+		<param name="Local" value="Releasing_Players.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="freeze draft order">
+		<param name="Name" value="Setting the draft order">
+		<param name="Local" value="Setting_the_draft_order.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="game">
+		<param name="Name" value="Overview of Games">
+		<param name="Local" value="Overview_of_Scheduled_and_Exhibition_Games.htm">
+		</OBJECT>
+	<UL>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="end of game options">
+			<param name="Name" value="Saving Game Data">
+			<param name="Local" value="Saving_Game_Data.htm">
+			</OBJECT>
+	</UL>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="game-by-game statistics">
+		<param name="Name" value="Converting Databases">
+		<param name="Local" value="Converting_Databases.htm">
+		<param name="Name" value="Leagues: Rules and Options">
+		<param name="Local" value="League_rules_and_options.htm">
+		<param name="Name" value="Setting up the League">
+		<param name="Local" value="Setting_up_the_League.htm">
+		<param name="Name" value="Exporting a League Database">
+		<param name="Local" value="Exporting_a_League_Database.htm">
+		<param name="Name" value="Updating Streaks and Usages">
+		<param name="Local" value="Updating_Streaks_and_Usages.htm">
+		<param name="Name" value="Restarting a Season">
+		<param name="Local" value="Restarting_a_Season.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="game account">
+		<param name="Name" value="Converting Databases">
+		<param name="Local" value="Converting_Databases.htm">
+		<param name="Name" value="Leagues: Rules and Options">
+		<param name="Local" value="League_rules_and_options.htm">
+		<param name="Name" value="Setting up the League">
+		<param name="Local" value="Setting_up_the_League.htm">
+		<param name="Name" value="Exporting Statistics">
+		<param name="Local" value="Exporting_Statistics.htm">
+		<param name="Name" value="Importing Statistics">
+		<param name="Local" value="Importing_Statistics.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="game accounts">
+		<param name="Name" value="Leagues: Rules and Options">
+		<param name="Local" value="League_rules_and_options.htm">
+		<param name="Name" value="Exporting Statistics">
+		<param name="Local" value="Exporting_Statistics.htm">
+		<param name="Name" value="Importing Statistics">
+		<param name="Local" value="Importing_Statistics.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="game list">
+		<param name="Name" value="Scheduled Games">
+		<param name="Local" value="Scheduled_Games.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="game log">
+		<param name="Name" value="Reading the Game log">
+		<param name="Local" value="Reading_the_Game_log.htm">
+		<param name="Name" value="Sample Game log">
+		<param name="Local" value="Sample_Game_log.htm">
+		<param name="Name" value="The Boxscore and Scorecard Tabs">
+		<param name="Local" value="The%20Boxscore%20and%20Scorecard%20Tabs.htm">
+		<param name="Name" value="Other Options">
+		<param name="Local" value="Other_Options.htm">
+		<param name="Name" value="Game Window">
+		<param name="Local" value="Game_Window.htm">
+		<param name="Name" value="Exporting a League Database">
+		<param name="Local" value="Exporting_a_League_Database.htm">
+		<param name="Name" value="Leagues: Rules and Options">
+		<param name="Local" value="League_rules_and_options.htm">
+		<param name="Name" value="Restarting a Season">
+		<param name="Local" value="Restarting_a_Season.htm">
+		<param name="Name" value="Converting Databases">
+		<param name="Local" value="Converting_Databases.htm">
+		<param name="Name" value="Saving Game Data">
+		<param name="Local" value="Saving_Game_Data.htm">
+		<param name="Name" value="Special Events">
+		<param name="Local" value="Special_Events.htm">
+		<param name="Name" value="Scheduled game window">
+		<param name="Local" value="Scheduled_game_window.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="game result">
+		<param name="Name" value="Converting Databases">
+		<param name="Local" value="Converting_Databases.htm">
+		<param name="Name" value="Overview of Schedules">
+		<param name="Local" value="Overview_of_Schedules.htm">
+		<param name="Name" value="Scheduling Tools">
+		<param name="Local" value="Scheduling_Tools.htm">
+		<param name="Name" value="Editing Game Results">
+		<param name="Local" value="Editing_Game_Results.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Game Screen">
+		<param name="Name" value="Color and Text">
+		<param name="Local" value="Color%20and%20Text.htm">
+		<param name="Name" value="The Game Screen">
+		<param name="Local" value="The_game_screen.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="game status">
+		<param name="Name" value="Importing and Exporting Schedules">
+		<param name="Local" value="Importing_and_Exporting_Schedules.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="game type">
+		<param name="Name" value="Importing and Exporting Schedules">
+		<param name="Local" value="Importing_and_Exporting_Schedules.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="game window">
+		<param name="Name" value="Game Window">
+		<param name="Local" value="Game_Window.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="games active">
+		<param name="Name" value="Players: DMB Statistics">
+		<param name="Local" value="Players_DMB_Statistics.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="games started">
+		<param name="Name" value="Players: Real-life Statistics">
+		<param name="Local" value="Player_Real-life_Statistics.htm">
+		<param name="Name" value="Player Profiles">
+		<param name="Local" value="Player_Profiles.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Generate">
+		<param name="Name" value="Working with Report Groups">
+		<param name="Local" value="Working_with_Report_Groups.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="generate (depth chart)">
+		<param name="Name" value="Saved lineups page">
+		<param name="Local" value="Saved_lineups_page.htm">
+		<param name="Name" value="Depth charts page">
+		<param name="Local" value="Depth_charts_page.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="generate (manager profile)">
+		<param name="Name" value="Pitching">
+		<param name="Local" value="Pitching.htm">
+		<param name="Name" value="What is a Manager Profile?">
+		<param name="Local" value="What_is_a_Manager_Profile_.htm">
+		<param name="Name" value="Saved lineups page">
+		<param name="Local" value="Saved_lineups_page.htm">
+		<param name="Name" value="Depth charts page">
+		<param name="Local" value="Depth_charts_page.htm">
+		<param name="Name" value="Manager profile generator">
+		<param name="Local" value="Manager_profile_generator.htm">
+		<param name="Name" value="Generating Manager Profiles">
+		<param name="Local" value="Generating_Manager_Profiles.htm">
+		</OBJECT>
+	<UL>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Match real-life playing time">
+			<param name="Name" value="Pitching">
+			<param name="Local" value="Pitching.htm">
+			<param name="Name" value="Saved lineups page">
+			<param name="Local" value="Saved_lineups_page.htm">
+			<param name="Name" value="Depth charts page">
+			<param name="Local" value="Depth_charts_page.htm">
+			</OBJECT>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Use player ratings">
+			<param name="Name" value="Pitching">
+			<param name="Local" value="Pitching.htm">
+			<param name="Name" value="Saved lineups page">
+			<param name="Local" value="Saved_lineups_page.htm">
+			<param name="Name" value="Depth charts page">
+			<param name="Local" value="Depth_charts_page.htm">
+			</OBJECT>
+	</UL>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="generate (pitching chart)">
+		<param name="Name" value="Pitching">
+		<param name="Local" value="Pitching.htm">
+		<param name="Name" value="Manager profile generator">
+		<param name="Local" value="Manager_profile_generator.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="generate (schedule)">
+		<param name="Name" value="Leagues: Post Season">
+		<param name="Local" value="Leagues_Post_Season.htm">
+		<param name="Name" value="Overview of Schedules">
+		<param name="Local" value="Overview_of_Schedules.htm">
+		<param name="Name" value="Scheduling Tools">
+		<param name="Local" value="Scheduling_Tools.htm">
+		<param name="Name" value="Schedule Generation">
+		<param name="Local" value="Schedule_Generation.htm">
+		<param name="Name" value="Generating Post-season Schedules">
+		<param name="Local" value="Generating_Post-season_Schedules.htm">
+		</OBJECT>
+	<UL>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="post-season">
+			<param name="Name" value="Leagues: Post Season">
+			<param name="Local" value="Leagues_Post_Season.htm">
+			<param name="Name" value="Organizations Post Season">
+			<param name="Local" value="Organizations_Post_Season.htm">
+			<param name="Name" value="Generating Post-season Schedules">
+			<param name="Local" value="Generating_Post-season_Schedules.htm">
+			</OBJECT>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="regular season">
+			<param name="Name" value="Overview of Schedules">
+			<param name="Local" value="Overview_of_Schedules.htm">
+			<param name="Name" value="Schedule Generation">
+			<param name="Local" value="Schedule_Generation.htm">
+			</OBJECT>
+	</UL>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="ground ball percentage">
+		<param name="Name" value="Players: Pitching Ratings">
+		<param name="Local" value="Players_Pitching_Ratings.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="groups">
+		<param name="Name" value="Adding a Memorized Report to a Report Group">
+		<param name="Local" value="Adding_a_Memorized_Report_to_a_Report_Group.htm">
+		<param name="Name" value="Creating a Report Group">
+		<param name="Local" value="Creating_a_Report_Group.htm">
+		<param name="Name" value="Generating a report group">
+		<param name="Local" value="Generating_a_report_group.htm">
+		<param name="Name" value="Report Groups Overview">
+		<param name="Local" value="Report_Groups_Overview.htm">
+		<param name="Name" value="Generating a web site">
+		<param name="Local" value="Generating_a_web_site.htm">
+		<param name="Name" value="Overview of Web Site Generation">
+		<param name="Local" value="Overview_of_Web_Site_Generation.htm">
+		<param name="Name" value="Working with Report Groups">
+		<param name="Local" value="Working_with_Report_Groups.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="guard the lines">
+		<param name="Name" value="Tendencies">
+		<param name="Local" value="Tendencies.htm">
+		<param name="Name" value="Defensive Tactics">
+		<param name="Local" value="Defensive_Tactics.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="heading">
+		<param name="Name" value="Creating Custom Reports">
+		<param name="Local" value="Custom_Reports.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="historical ballpark database">
+		<param name="Name" value="Overview of Parks">
+		<param name="Local" value="Overview_of_Parks.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="historical era database">
+		<param name="Name" value="Overview of Eras">
+		<param name="Local" value="Eras_overview.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="historical player information">
+		<param name="Name" value="Players: General information">
+		<param name="Local" value="Player_general_info.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="hit and run">
+		<param name="Name" value="Tendencies">
+		<param name="Local" value="Tendencies.htm">
+		<param name="Name" value="Offense Tactics">
+		<param name="Local" value="Offense_Tactics.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="hitter type">
+		<param name="Name" value="Players: Offensive Ratings">
+		<param name="Local" value="Players_Offensive_Ratings.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="hitting streak">
+		<param name="Name" value="Players: Real-life Statistics">
+		<param name="Local" value="Player_Real-life_Statistics.htm">
+		<param name="Name" value="Updating Streaks and Usages">
+		<param name="Local" value="Updating_Streaks_and_Usages.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="hold rating">
+		<param name="Name" value="Players: Pitching Ratings">
+		<param name="Local" value="Players_Pitching_Ratings.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="holding runners">
+		<param name="Name" value="Tendencies">
+		<param name="Local" value="Tendencies.htm">
+		<param name="Name" value="Defensive Tactics">
+		<param name="Local" value="Defensive_Tactics.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="home-field advantage">
+		<param name="Name" value="Leagues: Post Season">
+		<param name="Local" value="Leagues_Post_Season.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="host">
+		<param name="Name" value="NetPlay Overview">
+		<param name="Local" value="NetPlay_Overview.htm">
+		<param name="Name" value="Connecting to the Host">
+		<param name="Local" value="Connecting_to_the_Host.htm">
+		<param name="Name" value="Preparing to Host a NetPlay Session">
+		<param name="Local" value="Preparing_to_Host_a_NetPlay_Session.htm">
+		<param name="Name" value="Finding Your IP Address">
+		<param name="Local" value="Finding_Your_IP_Address.htm">
+		<param name="Name" value="Firewalls">
+		<param name="Local" value="Firewalls.htm">
+		<param name="Name" value="Opening a Port">
+		<param name="Local" value="Opening_a_Port.htm">
+		<param name="Name" value="Starting a Game">
+		<param name="Local" value="Starting_a_Game.htm">
+		<param name="Name" value="When a Game is Over">
+		<param name="Local" value="When_a_Game_is_Over.htm">
+		<param name="Name" value="Disconnecting">
+		<param name="Local" value="Disconnecting.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="HTML">
+		<param name="Name" value="Overview of Reports">
+		<param name="Local" value="Overview_of_Reports.htm">
+		<param name="Name" value="HTML formatting">
+		<param name="Local" value="HTML_formatting.htm">
+		<param name="Name" value="Generating a report group">
+		<param name="Local" value="Generating_a_report_group.htm">
+		<param name="Name" value="Report Groups Overview">
+		<param name="Local" value="Report_Groups_Overview.htm">
+		<param name="Name" value="Generating a web site">
+		<param name="Local" value="Generating_a_web_site.htm">
+		<param name="Name" value="Overview of Web Site Generation">
+		<param name="Local" value="Overview_of_Web_Site_Generation.htm">
+		<param name="Name" value="Generating Reports">
+		<param name="Local" value="Generating_Reports.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Human">
+		<param name="Name" value="Managers">
+		<param name="Local" value="Managers.htm">
+		<param name="Name" value="Managers: Human or Computer">
+		<param name="Local" value="Managers_Human_or_Computer.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="human manager">
+		<param name="Name" value="Baserunning Decisions">
+		<param name="Local" value="Baserunning_Decisions.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="image file">
+		<param name="Name" value="Parks Physical Information">
+		<param name="Local" value="Parks_Physical_Information.htm">
+		<param name="Name" value="Player Picture Images">
+		<param name="Local" value="Player_Picture_Images.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="images file">
+		<param name="Name" value="Parks Image Files">
+		<param name="Local" value="Parks_Image_Files.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="import">
+		<param name="Name" value="Importing a Team">
+		<param name="Local" value="Importing_a_Team.htm">
+		<param name="Name" value="Importing a Park">
+		<param name="Local" value="Importing_a_Park.htm">
+		<param name="Name" value="Players: General information">
+		<param name="Local" value="Player_general_info.htm">
+		<param name="Name" value="Importing a Player">
+		<param name="Local" value="Importing_a_Player.htm">
+		<param name="Name" value="Importing an Era">
+		<param name="Local" value="Importing_an_Era.htm">
+		<param name="Name" value="Overview of Schedules">
+		<param name="Local" value="Overview_of_Schedules.htm">
+		<param name="Name" value="Scheduling Tools">
+		<param name="Local" value="Scheduling_Tools.htm">
+		<param name="Name" value="Importing and Exporting Schedules">
+		<param name="Local" value="Importing_and_Exporting_Schedules.htm">
+		<param name="Name" value="Installing a League Database">
+		<param name="Local" value="Installing_a_League_Database.htm">
+		<param name="Name" value="Importing Statistics">
+		<param name="Local" value="Importing_Statistics.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="in at the corners">
+		<param name="Name" value="Defensive Tactics">
+		<param name="Local" value="Defensive_Tactics.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="index">
+		<param name="Name" value="Rebuilding Database Indices">
+		<param name="Local" value="Rebuilding_Database_Indices.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="ineligible">
+		<param name="Name" value="Lineup Selection Making Substitutions During a Game">
+		<param name="Local" value="Lineup_Selection_Making_Substitutions_During_a_Game.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="infield in">
+		<param name="Name" value="Tendencies">
+		<param name="Local" value="Tendencies.htm">
+		<param name="Name" value="Defensive Tactics">
+		<param name="Local" value="Defensive_Tactics.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="injury">
+		<param name="Name" value="Players: Injury and Usage Info">
+		<param name="Local" value="Players_Injury_and_Usage_Info.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Injured List">
+		<param name="Name" value="Rosters">
+		<param name="Local" value="Viewing%20the%20Roster%20and%20Manager.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="injury log">
+		<param name="Name" value="Converting Databases">
+		<param name="Local" value="Converting_Databases.htm">
+		<param name="Name" value="Editing injury reports">
+		<param name="Local" value="Editing_injury_reports.htm">
+		<param name="Name" value="Restarting a Season">
+		<param name="Local" value="Restarting_a_Season.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="injury rating">
+		<param name="Name" value="Players: Injury Ratings">
+		<param name="Local" value="Players_Injury_Ratings.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="injury report">
+		<param name="Name" value="Player Profiles">
+		<param name="Local" value="Player_Profiles.htm">
+		<param name="Name" value="Editing injury reports">
+		<param name="Local" value="Editing_injury_reports.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="injury rule">
+		<param name="Name" value="Leagues: Rules and Options">
+		<param name="Local" value="League_rules_and_options.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="injury system">
+		<param name="Name" value="Leagues: Overview">
+		<param name="Local" value="Leagues_Overview.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="InPr">
+		<param name="Name" value="Scheduled game window">
+		<param name="Local" value="Scheduled_game_window.htm">
+		<param name="Name" value="Resuming a saved game">
+		<param name="Local" value="Resuming_a_saved_game.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="install">
+		<param name="Name" value="What is a Database?">
+		<param name="Local" value="What_is_a_Database.htm">
+		<param name="Name" value="Installing a League Database">
+		<param name="Local" value="Installing_a_League_Database.htm">
+		<param name="Name" value="Installing a Season Disk">
+		<param name="Local" value="Installing_a_season_disk.htm">
+		</OBJECT>
+	<UL>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="league database">
+			<param name="Name" value="Installing a League Database">
+			<param name="Local" value="Installing_a_League_Database.htm">
+			<param name="Name" value="What is a Database?">
+			<param name="Local" value="What_is_a_Database.htm">
+			</OBJECT>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="season disk">
+			<param name="Name" value="What is a Database?">
+			<param name="Local" value="What_is_a_Database.htm">
+			<param name="Name" value="Installing a Season Disk">
+			<param name="Local" value="Installing_a_season_disk.htm">
+			</OBJECT>
+	</UL>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Intentional walk">
+		<param name="Name" value="Pitching Tactics">
+		<param name="Local" value="Pitching_Tactics.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="inter-league games">
+		<param name="Name" value="Creating a New Schedule">
+		<param name="Local" value="Creating_a_New_Schedule.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="inter-league play">
+		<param name="Name" value="Leagues: General information">
+		<param name="Local" value="Leagues_general_info.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="interactive game">
+		<param name="Name" value="Overview of Games">
+		<param name="Local" value="Overview_of_Scheduled_and_Exhibition_Games.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="internet">
+		<param name="Name" value="NetPlay Overview">
+		<param name="Local" value="NetPlay_Overview.htm">
+		<param name="Name" value="Finding Your IP Address">
+		<param name="Local" value="Finding_Your_IP_Address.htm">
+		<param name="Name" value="Firewalls">
+		<param name="Local" value="Firewalls.htm">
+		<param name="Name" value="Opening a Port">
+		<param name="Local" value="Opening_a_Port.htm">
+		<param name="Name" value="If the Connection is Dropped">
+		<param name="Local" value="If_the_Connection_is_Dropped.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="IP address">
+		<param name="Name" value="Finding Your IP Address">
+		<param name="Local" value="Finding_Your_IP_Address.htm">
+		<param name="Name" value="NetPlay Overview">
+		<param name="Local" value="NetPlay_Overview.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="jam rating">
+		<param name="Name" value="Players: Pitching Ratings">
+		<param name="Local" value="Players_Pitching_Ratings.htm">
+		<param name="Name" value="Clutch and Jam Ratings">
+		<param name="Local" value="Clutch_and_Jam_Ratings.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="jump rating">
+		<param name="Name" value="Players: Offensive Ratings">
+		<param name="Local" value="Players_Offensive_Ratings.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Junk">
+		<param name="Name" value="Players: Pitcher Profile">
+		<param name="Local" value="Players__Pitcher_Profile.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="keyword">
+		<param name="Name" value="Creating Custom Reports">
+		<param name="Local" value="Custom_Reports.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Knuckleball">
+		<param name="Name" value="Players: Pitcher Profile">
+		<param name="Local" value="Players__Pitcher_Profile.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="league">
+		<param name="Name" value="Converting Databases">
+		<param name="Local" value="Converting_Databases.htm">
+		<param name="Name" value="Leagues: Overview">
+		<param name="Local" value="Leagues_Overview.htm">
+		<param name="Name" value="Leagues: General information">
+		<param name="Local" value="Leagues_general_info.htm">
+		<param name="Name" value="Leagues: League teams">
+		<param name="Local" value="Leagues_teams_tab.htm">
+		<param name="Name" value="Leagues: Rules and Options">
+		<param name="Local" value="League_rules_and_options.htm">
+		<param name="Name" value="Leagues: Post Season">
+		<param name="Local" value="Leagues_Post_Season.htm">
+		<param name="Name" value="Creating a New League">
+		<param name="Local" value="Creating_a_New_League.htm">
+		<param name="Name" value="Overview of Organizations">
+		<param name="Local" value="Overview_of_Organizations.htm">
+		<param name="Name" value="Organizations: General Information">
+		<param name="Local" value="Org_general_info.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="League Database">
+		<param name="Name" value="Transfers: Overview">
+		<param name="Local" value="Transfers_Overview.htm">
+		<param name="Name" value="Setting up the League">
+		<param name="Local" value="Setting_up_the_League.htm">
+		<param name="Name" value="Exporting a League Database">
+		<param name="Local" value="Exporting_a_League_Database.htm">
+		<param name="Name" value="Installing a League Database">
+		<param name="Local" value="Installing_a_League_Database.htm">
+		<param name="Name" value="Creating a League Database">
+		<param name="Local" value="Creating_a_League_Database.htm">
+		<param name="Name" value="Exporting Statistics">
+		<param name="Local" value="Exporting_Statistics.htm">
+		<param name="Name" value="Importing Statistics">
+		<param name="Local" value="Importing_Statistics.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="league game">
+		<param name="Name" value="Overview of Games">
+		<param name="Local" value="Overview_of_Scheduled_and_Exhibition_Games.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="league rules">
+		<param name="Name" value="Leagues: Overview">
+		<param name="Local" value="Leagues_Overview.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="league schedule">
+		<param name="Name" value="Leagues: Overview">
+		<param name="Local" value="Leagues_Overview.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Left/right">
+		<param name="Name" value="Creating a New Player">
+		<param name="Local" value="Creating%20a%20New%20Player.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="limit bench playing time">
+		<param name="Name" value="Leagues: Rules and Options">
+		<param name="Local" value="League_rules_and_options.htm">
+		<param name="Name" value="Depth Charts">
+		<param name="Local" value="Depth_Charts.htm">
+		<param name="Name" value="Playing time limits">
+		<param name="Local" value="Playing_time_limits.htm">
+		<param name="Name" value="Depth charts page">
+		<param name="Local" value="Depth_charts_page.htm">
+		<param name="Name" value="Player Status Codes">
+		<param name="Local" value="Player_Status_Codes.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="linescore">
+		<param name="Name" value="The Scoreboard">
+		<param name="Local" value="The%20Game%20Score.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="lineup">
+		<param name="Name" value="Batting Order">
+		<param name="Local" value="Batting_Order.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="lineup selection window">
+		<param name="Name" value="Overview of lineup selection">
+		<param name="Local" value="Setting_Lineups.htm">
+		<param name="Name" value="Selecting a Starting Pitcher">
+		<param name="Local" value="Selecting_a_Starting_Pitcher.htm">
+		<param name="Name" value="Lineup Selection Making Substitutions During a Game">
+		<param name="Local" value="Lineup_Selection_Making_Substitutions_During_a_Game.htm">
+		<param name="Name" value="Player Status Codes">
+		<param name="Local" value="Player_Status_Codes.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Lineups">
+		<param name="Name" value="Lineups">
+		<param name="Local" value="Lineups.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="long relief">
+		<param name="Name" value="Pitching Chart">
+		<param name="Local" value="Pitching_Chart.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Manager">
+		<param name="Name" value="Transfers: Overview">
+		<param name="Local" value="Transfers_Overview.htm">
+		<param name="Name" value="Exporting a League Database">
+		<param name="Local" value="Exporting_a_League_Database.htm">
+		<param name="Name" value="Installing a League Database">
+		<param name="Local" value="Installing_a_League_Database.htm">
+		<param name="Name" value="Creating a League Database">
+		<param name="Local" value="Creating_a_League_Database.htm">
+		<param name="Name" value="Updating Streaks and Usages">
+		<param name="Local" value="Updating_Streaks_and_Usages.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="manager profile">
+		<param name="Name" value="Migrating a Database">
+		<param name="Local" value="Migrating%20a%20Database.htm">
+		<param name="Name" value="Importing a Team">
+		<param name="Local" value="Importing_a_Team.htm">
+		<param name="Name" value="Drafting and Manager Profiles">
+		<param name="Local" value="Drafting_and_Manager_Profiles.htm">
+		<param name="Name" value="Overview of Rosters and Profiles">
+		<param name="Local" value="Overview_of_Rosters_and_Profiles.htm">
+		<param name="Name" value="What is a Manager Profile?">
+		<param name="Local" value="What_is_a_Manager_Profile_.htm">
+		<param name="Name" value="Saved Lineups">
+		<param name="Local" value="Saved_Lineups.htm">
+		<param name="Name" value="Roster / manager profile window">
+		<param name="Local" value="Roster_mp_window.htm">
+		<param name="Name" value="Pitching">
+		<param name="Local" value="Pitching.htm">
+		<param name="Name" value="Saved lineups page">
+		<param name="Local" value="Saved_lineups_page.htm">
+		<param name="Name" value="Depth charts page">
+		<param name="Local" value="Depth_charts_page.htm">
+		<param name="Name" value="Manager Profiles">
+		<param name="Local" value="Manager_Profiles.htm">
+		<param name="Name" value="Manager profile generator">
+		<param name="Local" value="Manager_profile_generator.htm">
+		<param name="Name" value="Selecting the Lineup">
+		<param name="Local" value="Selecting_the_Lineup.htm">
+		<param name="Name" value="Lineup Selection Making Substitutions During a Game">
+		<param name="Local" value="Lineup_Selection_Making_Substitutions_During_a_Game.htm">
+		<param name="Name" value="Other Options">
+		<param name="Local" value="Other_Options.htm">
+		<param name="Name" value="Exporting Statistics">
+		<param name="Local" value="Exporting_Statistics.htm">
+		<param name="Name" value="Importing Statistics">
+		<param name="Local" value="Importing_Statistics.htm">
+		<param name="Name" value="Generating Manager Profiles">
+		<param name="Local" value="Generating_Manager_Profiles.htm">
+		<param name="Name" value="League Setup: Generating a Computer Manager">
+		<param name="Local" value="League_Setup_Generating_a_Computer_Manager.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="manager tendencies">
+		<param name="Name" value="Overview of Rosters and Profiles">
+		<param name="Local" value="Overview_of_Rosters_and_Profiles.htm">
+		<param name="Name" value="Tendencies">
+		<param name="Local" value="Tendencies.htm">
+		<param name="Name" value="Tendencies page">
+		<param name="Local" value="Tendencies_page.htm">
+		<param name="Name" value="Manager profile generator">
+		<param name="Local" value="Manager_profile_generator.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Managers">
+		<param name="Name" value="Managers">
+		<param name="Local" value="Managers.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="memorized report">
+		<param name="Name" value="Overview of Reports">
+		<param name="Local" value="Overview_of_Reports.htm">
+		<param name="Name" value="Generating Reports">
+		<param name="Local" value="Generating_Reports.htm">
+		<param name="Name" value="Memorized Reports">
+		<param name="Local" value="Memorized_Reports.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="migrate">
+		<param name="Name" value="What is a Database?">
+		<param name="Local" value="What_is_a_Database.htm">
+		<param name="Name" value="Migrating a Database">
+		<param name="Local" value="Migrating%20a%20Database.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Modify Weather">
+		<param name="Name" value="Modify Weather">
+		<param name="Local" value="Modify_Weather.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="mopup">
+		<param name="Name" value="Pitching Chart">
+		<param name="Local" value="Pitching_Chart.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="multi-team player">
+		<param name="Name" value="Migrating a Database">
+		<param name="Local" value="Migrating%20a%20Database.htm">
+		<param name="Name" value="Draft Preparation">
+		<param name="Local" value="Draft_Preparation.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Multiple Items">
+		<param name="Name" value="Selecting Multiple Items in a List">
+		<param name="Local" value="selecting_multiple_items.htm">
+		</OBJECT>
+	<UL>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Selecting">
+			<param name="Name" value="Selecting Multiple Items in a List">
+			<param name="Local" value="selecting_multiple_items.htm">
+			<param name="Name" value="Organizer Overview">
+			<param name="Local" value="Overview%20of%20New%20Items.htm">
+			</OBJECT>
+	</UL>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="NetPlay">
+		<param name="Name" value="NetPlay Overview">
+		<param name="Local" value="NetPlay_Overview.htm">
+		<param name="Name" value="NetPlay Options">
+		<param name="Local" value="NetPlay_Options.htm">
+		<param name="Name" value="Preparing to Host a NetPlay Session">
+		<param name="Local" value="Preparing_to_Host_a_NetPlay_Session.htm">
+		<param name="Name" value="The NetPlay Window">
+		<param name="Local" value="The_NetPlay_Window.htm">
+		<param name="Name" value="Connecting to the Host">
+		<param name="Local" value="Connecting_to_the_Host.htm">
+		<param name="Name" value="Finding Your IP Address">
+		<param name="Local" value="Finding_Your_IP_Address.htm">
+		<param name="Name" value="Firewalls">
+		<param name="Local" value="Firewalls.htm">
+		<param name="Name" value="Opening a Port">
+		<param name="Local" value="Opening_a_Port.htm">
+		<param name="Name" value="Chatting Before or After a Game">
+		<param name="Local" value="Chatting_Before_or_After_a_Game.htm">
+		<param name="Name" value="Chatting During a Game">
+		<param name="Local" value="Chatting_During_a_Game.htm">
+		<param name="Name" value="Starting a Game">
+		<param name="Local" value="Starting_a_Game.htm">
+		<param name="Name" value="Choosing Starting Pitchers and Lineups">
+		<param name="Local" value="Choosing_Starting_Pitchers_and_Lineups.htm">
+		<param name="Name" value="Playing a Game">
+		<param name="Local" value="Playing_a_Game.htm">
+		<param name="Name" value="Quick Play">
+		<param name="Local" value="Quick_Play.htm">
+		<param name="Name" value="Abandoning a Game">
+		<param name="Local" value="Abandoning_a_Game.htm">
+		<param name="Name" value="When a Game is Over">
+		<param name="Local" value="When_a_Game_is_Over.htm">
+		<param name="Name" value="Disconnecting">
+		<param name="Local" value="Disconnecting.htm">
+		<param name="Name" value="If the Connection is Dropped">
+		<param name="Local" value="If_the_Connection_is_Dropped.htm">
+		<param name="Name" value="Trouble-shooting">
+		<param name="Local" value="Trouble-shooting.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="newly-drafted rosters">
+		<param name="Name" value="Overview of Schedules">
+		<param name="Local" value="Overview_of_Schedules.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="non-commercial use">
+		<param name="Name" value="Transfers: Overview">
+		<param name="Local" value="Transfers_Overview.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="normal defense">
+		<param name="Name" value="Defensive Tactics">
+		<param name="Local" value="Defensive_Tactics.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="note">
+		<param name="Name" value="Converting Databases">
+		<param name="Local" value="Converting_Databases.htm">
+		<param name="Name" value="Overview of Notes">
+		<param name="Local" value="Notes_Overview.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="off day">
+		<param name="Name" value="Schedule Generation">
+		<param name="Local" value="Schedule_Generation.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="off days">
+		<param name="Name" value="Scheduling Tools">
+		<param name="Local" value="Scheduling_Tools.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="offensive ratings">
+		<param name="Name" value="Players: Offensive Ratings">
+		<param name="Local" value="Players_Offensive_Ratings.htm">
+		<param name="Name" value="Player Profiles">
+		<param name="Local" value="Player_Profiles.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="offensive tactics">
+		<param name="Name" value="Offense Tactics">
+		<param name="Local" value="Playing_Offense.htm">
+		<param name="Name" value="Offense Tactics">
+		<param name="Local" value="Offense_Tactics.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Ohtani rule">
+		<param name="Name" value="Starting Pitcher As DH">
+		<param name="Local" value="Starting_Pitcher_As_DH.htm">
+		<param name="Name" value="Leagues: Rules and Options">
+		<param name="Local" value="League_rules_and_options.htm">
+		<param name="Name" value="Selecting the Lineup">
+		<param name="Local" value="Selecting_the_Lineup.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="opener">
+		<param name="Name" value="Players: Pitching Ratings">
+		<param name="Local" value="Players_Pitching_Ratings.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="opening day roster">
+		<param name="Name" value="Real-life transactions and lineups">
+		<param name="Local" value="Real-life_transactions_and_lineups.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="options">
+		<param name="Name" value="Leagues: Rules and Options">
+		<param name="Local" value="League_rules_and_options.htm">
+		<param name="Name" value="Displaying Reports on the Screen">
+		<param name="Local" value="Displaying_Reports_on_the_Screen.htm">
+		<param name="Name" value="Memorized Reports">
+		<param name="Local" value="Memorized_Reports.htm">
+		<param name="Name" value="Reporting Options Overview">
+		<param name="Local" value="Reporting_Options_Overview.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="organization">
+		<param name="Name" value="Converting Databases">
+		<param name="Local" value="Converting_Databases.htm">
+		<param name="Name" value="Leagues: General information">
+		<param name="Local" value="Leagues_general_info.htm">
+		<param name="Name" value="Leagues: Rules and Options">
+		<param name="Local" value="League_rules_and_options.htm">
+		<param name="Name" value="Overview of Organizations">
+		<param name="Local" value="Overview_of_Organizations.htm">
+		<param name="Name" value="Organizations: General Information">
+		<param name="Local" value="Org_general_info.htm">
+		<param name="Name" value="Organizations Post Season">
+		<param name="Local" value="Organizations_Post_Season.htm">
+		<param name="Name" value="Creating a New Organization">
+		<param name="Local" value="Creating_a_New_Organization.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="organizer">
+		<param name="Name" value="Selecting Multiple Items in a List">
+		<param name="Local" value="selecting_multiple_items.htm">
+		<param name="Name" value="Organizer Overview">
+		<param name="Local" value="Overview%20of%20New%20Items.htm">
+		<param name="Name" value="Importing a Team">
+		<param name="Local" value="Importing_a_Team.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="out of position">
+		<param name="Name" value="Players: Defensive Ratings">
+		<param name="Local" value="Players_Defensive_Ratings.htm">
+		<param name="Name" value="Players: Ratings Overview">
+		<param name="Local" value="Player_Ratings_overview.htm">
+		<param name="Name" value="Playing out of postion">
+		<param name="Local" value="Playing_out_of_postion.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="out pitch">
+		<param name="Name" value="Players: Pitcher Profile">
+		<param name="Local" value="Players__Pitcher_Profile.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="park">
+		<param name="Name" value="The Diamond">
+		<param name="Local" value="The%20Diamond.htm">
+		<param name="Name" value="Converting Databases">
+		<param name="Local" value="Converting_Databases.htm">
+		<param name="Name" value="Importing a Team">
+		<param name="Local" value="Importing_a_Team.htm">
+		<param name="Name" value="Overview of Parks">
+		<param name="Local" value="Overview_of_Parks.htm">
+		<param name="Name" value="Parks General Information">
+		<param name="Local" value="Parks_General_Information.htm">
+		<param name="Name" value="Parks Image Files">
+		<param name="Local" value="Parks_Image_Files.htm">
+		<param name="Name" value="Parks Statistical Factors">
+		<param name="Local" value="Parks_Statistical_Factors.htm">
+		<param name="Name" value="Creating a New Park">
+		<param name="Local" value="Creating_a_New_Park.htm">
+		<param name="Name" value="Importing a Park">
+		<param name="Local" value="Importing_a_Park.htm">
+		<param name="Name" value="Creating a New Player">
+		<param name="Local" value="Creating%20a%20New%20Player.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="park-neutral ratings">
+		<param name="Name" value="Overview of Parks">
+		<param name="Local" value="Overview_of_Parks.htm">
+		<param name="Name" value="Creating a New Player">
+		<param name="Local" value="Creating%20a%20New%20Player.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="park factors">
+		<param name="Name" value="Overview of Parks">
+		<param name="Local" value="Overview_of_Parks.htm">
+		<param name="Name" value="Parks Statistical Factors">
+		<param name="Local" value="Parks_Statistical_Factors.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="passed ball rating">
+		<param name="Name" value="Players: Defensive Ratings">
+		<param name="Local" value="Players_Defensive_Ratings.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="percent active">
+		<param name="Name" value="Players: Injury Ratings">
+		<param name="Local" value="Players_Injury_Ratings.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="percent disabled">
+		<param name="Name" value="Players: Injury Ratings">
+		<param name="Local" value="Players_Injury_Ratings.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="pickoff throw">
+		<param name="Name" value="Pitching Tactics">
+		<param name="Local" value="Pitching_Tactics.htm">
+		<param name="Name" value="Pickoff Throw Rule">
+		<param name="Local" value="Pickoff_Throw_Rule.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="pinch hitter">
+		<param name="Name" value="Depth Charts">
+		<param name="Local" value="Depth_Charts.htm">
+		<param name="Name" value="Playing time limits">
+		<param name="Local" value="Playing_time_limits.htm">
+		<param name="Name" value="Tendencies">
+		<param name="Local" value="Tendencies.htm">
+		<param name="Name" value="Lineup Selection Making Substitutions During a Game">
+		<param name="Local" value="Lineup_Selection_Making_Substitutions_During_a_Game.htm">
+		<param name="Name" value="The Benches">
+		<param name="Local" value="The_benches.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="pinch runner">
+		<param name="Name" value="Lineup Selection Making Substitutions During a Game">
+		<param name="Local" value="Lineup_Selection_Making_Substitutions_During_a_Game.htm">
+		<param name="Name" value="The Benches">
+		<param name="Local" value="The_benches.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="pitch-by-pitch mode">
+		<param name="Name" value="Other Options">
+		<param name="Local" value="Other_Options.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="pitch-by-pitch rates">
+		<param name="Name" value="Overview of Eras">
+		<param name="Local" value="Eras_overview.htm">
+		<param name="Name" value="Eras General Information">
+		<param name="Local" value="Eras_General_Information.htm">
+		<param name="Name" value="Eras Rates">
+		<param name="Local" value="Eras_Rates.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="pitch around">
+		<param name="Name" value="Pitching Tactics">
+		<param name="Local" value="Pitching_Tactics.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="pitch count">
+		<param name="Name" value="The Diamond">
+		<param name="Local" value="The%20Diamond.htm">
+		<param name="Name" value="Players: DMB Statistics">
+		<param name="Local" value="Players_DMB_Statistics.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Pitch inventory">
+		<param name="Name" value="Players: Pitcher Profile">
+		<param name="Local" value="Players__Pitcher_Profile.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="pitch out">
+		<param name="Name" value="Pitching Tactics">
+		<param name="Local" value="Pitching_Tactics.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="pitcher">
+		<param name="Name" value="Players: Pitching Ratings">
+		<param name="Local" value="Players_Pitching_Ratings.htm">
+		<param name="Name" value="Players: Pitcher Profile">
+		<param name="Local" value="Players__Pitcher_Profile.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="pitcher fatigue">
+		<param name="Name" value="Players: Pitching Ratings">
+		<param name="Local" value="Players_Pitching_Ratings.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Pitching">
+		<param name="Name" value="Players: Pitcher Profile">
+		<param name="Local" value="Players__Pitcher_Profile.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="pitching chart">
+		<param name="Name" value="Pitching Chart">
+		<param name="Local" value="Pitching_Chart.htm">
+		<param name="Name" value="Pitching">
+		<param name="Local" value="Pitching.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="pitching ratings">
+		<param name="Name" value="Players: Pitching Ratings">
+		<param name="Local" value="Players_Pitching_Ratings.htm">
+		<param name="Name" value="Player Profiles">
+		<param name="Local" value="Player_Profiles.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="pitching splits">
+		<param name="Name" value="Players: Real-life Statistics">
+		<param name="Local" value="Player_Real-life_Statistics.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="pitching statistics">
+		<param name="Name" value="Players: Real-life Statistics">
+		<param name="Local" value="Player_Real-life_Statistics.htm">
+		<param name="Name" value="Player Profiles">
+		<param name="Local" value="Player_Profiles.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Pitching style">
+		<param name="Name" value="Players: Pitcher Profile">
+		<param name="Local" value="Players__Pitcher_Profile.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="pitching tactics">
+		<param name="Name" value="Basic tutorial: Defensive tactics">
+		<param name="Local" value="Tutorial_defensive_tactics.htm">
+		<param name="Name" value="Pitching Tactics">
+		<param name="Local" value="Pitching_Tactics.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="platoon">
+		<param name="Name" value="Depth Charts">
+		<param name="Local" value="Depth_Charts.htm">
+		<param name="Name" value="Tendencies">
+		<param name="Local" value="Tendencies.htm">
+		<param name="Name" value="Depth charts page">
+		<param name="Local" value="Depth_charts_page.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="play">
+		<param name="Name" value="Options">
+		<param name="Local" value="Options.htm">
+		<param name="Name" value="Saved Lineups">
+		<param name="Local" value="Saved_Lineups.htm">
+		<param name="Name" value="Overview of Games">
+		<param name="Local" value="Overview_of_Scheduled_and_Exhibition_Games.htm">
+		<param name="Name" value="Starting scheduled games">
+		<param name="Local" value="Starting_scheduled_games.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="play-by-play commentary">
+		<param name="Name" value="Basic tutorial: Defensive tactics">
+		<param name="Local" value="Tutorial_defensive_tactics.htm">
+		<param name="Name" value="Exhibition Game Options">
+		<param name="Local" value="Exhibition_game_options.htm">
+		<param name="Name" value="Scheduled Game Options">
+		<param name="Local" value="Scheduled_Game_Options.htm">
+		<param name="Name" value="Players: Pitcher Profile">
+		<param name="Local" value="Players__Pitcher_Profile.htm">
+		</OBJECT>
+	<UL>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="speed of display">
+			<param name="Name" value="Basic tutorial: Defensive tactics">
+			<param name="Local" value="Tutorial_defensive_tactics.htm">
+			<param name="Name" value="Exhibition Game Options">
+			<param name="Local" value="Exhibition_game_options.htm">
+			<param name="Name" value="Scheduled Game Options">
+			<param name="Local" value="Scheduled_Game_Options.htm">
+			</OBJECT>
+	</UL>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="play behind">
+		<param name="Name" value="Tendencies">
+		<param name="Local" value="Tendencies.htm">
+		<param name="Name" value="Defensive Tactics">
+		<param name="Local" value="Defensive_Tactics.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Play Cycle">
+		<param name="Name" value="Transfers: Overview">
+		<param name="Local" value="Transfers_Overview.htm">
+		<param name="Name" value="Exporting a League Database">
+		<param name="Local" value="Exporting_a_League_Database.htm">
+		<param name="Name" value="Installing a League Database">
+		<param name="Local" value="Installing_a_League_Database.htm">
+		<param name="Name" value="Creating a League Database">
+		<param name="Local" value="Creating_a_League_Database.htm">
+		<param name="Name" value="Exporting Statistics">
+		<param name="Local" value="Exporting_Statistics.htm">
+		<param name="Name" value="Importing Statistics">
+		<param name="Local" value="Importing_Statistics.htm">
+		<param name="Name" value="Updating Streaks and Usages">
+		<param name="Local" value="Updating_Streaks_and_Usages.htm">
+		<param name="Name" value="Resetting player usage">
+		<param name="Local" value="Resetting_player_usage.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="player">
+		<param name="Name" value="Converting Databases">
+		<param name="Local" value="Converting_Databases.htm">
+		<param name="Name" value="Importing a Team">
+		<param name="Local" value="Importing_a_Team.htm">
+		<param name="Name" value="Overview of Players">
+		<param name="Local" value="Players_Overview.htm">
+		<param name="Name" value="Players: General information">
+		<param name="Local" value="Player_general_info.htm">
+		<param name="Name" value="Players: Real-life Statistics">
+		<param name="Local" value="Player_Real-life_Statistics.htm">
+		<param name="Name" value="Players: DMB Statistics">
+		<param name="Local" value="Players_DMB_Statistics.htm">
+		<param name="Name" value="Players: Ratings Overview">
+		<param name="Local" value="Player_Ratings_overview.htm">
+		<param name="Name" value="Players: Offensive Ratings">
+		<param name="Local" value="Players_Offensive_Ratings.htm">
+		<param name="Name" value="Players: Defensive Ratings">
+		<param name="Local" value="Players_Defensive_Ratings.htm">
+		<param name="Name" value="Players: Pitching Ratings">
+		<param name="Local" value="Players_Pitching_Ratings.htm">
+		<param name="Name" value="Players: Injury Ratings">
+		<param name="Local" value="Players_Injury_Ratings.htm">
+		<param name="Name" value="Players: Injury and Usage Info">
+		<param name="Local" value="Players_Injury_and_Usage_Info.htm">
+		<param name="Name" value="Creating a New Player">
+		<param name="Local" value="Creating%20a%20New%20Player.htm">
+		<param name="Name" value="Modifying a Player">
+		<param name="Local" value="Modifying_a_Player.htm">
+		<param name="Name" value="Importing a Player">
+		<param name="Local" value="Importing_a_Player.htm">
+		<param name="Name" value="Player Profiles">
+		<param name="Local" value="Player_Profiles.htm">
+		<param name="Name" value="Importing Statistics">
+		<param name="Local" value="Importing_Statistics.htm">
+		<param name="Name" value="Trading Players">
+		<param name="Local" value="Trading_Players.htm">
+		<param name="Name" value="Releasing Players">
+		<param name="Local" value="Releasing_Players.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="player creation">
+		<param name="Name" value="Overview of Eras">
+		<param name="Local" value="Eras_overview.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Player creation options">
+		<param name="Name" value="Creating a New Player">
+		<param name="Local" value="Creating%20a%20New%20Player.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="player directories">
+		<param name="Name" value="What is a Database?">
+		<param name="Local" value="What_is_a_Database.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="player disk">
+		<param name="Name" value="What is a Database?">
+		<param name="Local" value="What_is_a_Database.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="player pictures">
+		<param name="Name" value="Player Picture Images">
+		<param name="Local" value="Player_Picture_Images.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="player profile">
+		<param name="Name" value="Player Profiles">
+		<param name="Local" value="Player_Profiles.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="player tendencies">
+		<param name="Name" value="Overview of Rosters and Profiles">
+		<param name="Local" value="Overview_of_Rosters_and_Profiles.htm">
+		<param name="Name" value="Player Tendencies">
+		<param name="Local" value="Player_Tendencies_Expl.htm">
+		<param name="Name" value="Player Tendencies page">
+		<param name="Local" value="Player_Tendencies_page.htm">
+		<param name="Name" value="Manager profile generator">
+		<param name="Local" value="Manager_profile_generator.htm">
+		<param name="Name" value="What is a Manager Profile?">
+		<param name="Local" value="What_is_a_Manager_Profile_.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="playing field">
+		<param name="Name" value="The Diamond">
+		<param name="Local" value="The%20Diamond.htm">
+		<param name="Name" value="Overview of Parks">
+		<param name="Local" value="Overview_of_Parks.htm">
+		<param name="Name" value="Parks Physical Information">
+		<param name="Local" value="Parks_Physical_Information.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Playing out of position">
+		<param name="Name" value="Players: Defensive Ratings">
+		<param name="Local" value="Players_Defensive_Ratings.htm">
+		<param name="Name" value="Playing out of postion">
+		<param name="Local" value="Playing_out_of_postion.htm">
+		<param name="Name" value="Players: Ratings Overview">
+		<param name="Local" value="Player_Ratings_overview.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="playing time limits">
+		<param name="Name" value="Depth Charts">
+		<param name="Local" value="Depth_Charts.htm">
+		<param name="Name" value="Playing time limits">
+		<param name="Local" value="Playing_time_limits.htm">
+		<param name="Name" value="Pitching">
+		<param name="Local" value="Pitching.htm">
+		<param name="Name" value="Saved lineups page">
+		<param name="Local" value="Saved_lineups_page.htm">
+		<param name="Name" value="Depth charts page">
+		<param name="Local" value="Depth_charts_page.htm">
+		<param name="Name" value="Manager profile generator">
+		<param name="Local" value="Manager_profile_generator.htm">
+		<param name="Name" value="Tutorial Overview">
+		<param name="Local" value="Tutorial%20Overview.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="playing time penalties">
+		<param name="Name" value="Leagues: Playing Time Limits">
+		<param name="Local" value="Leagues__Playing_Time_Limits.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="popup menu">
+		<param name="Name" value="Popup Menus">
+		<param name="Local" value="Popup_Menus.htm">
+		<param name="Name" value="Organizer Overview">
+		<param name="Local" value="Overview%20of%20New%20Items.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="port">
+		<param name="Name" value="Opening a Port">
+		<param name="Local" value="Opening_a_Port.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="postseason">
+		<param name="Name" value="Leagues: Post Season">
+		<param name="Local" value="Leagues_Post_Season.htm">
+		<param name="Name" value="Overview of Organizations">
+		<param name="Local" value="Overview_of_Organizations.htm">
+		<param name="Name" value="Organizations Post Season">
+		<param name="Local" value="Organizations_Post_Season.htm">
+		<param name="Name" value="Generating Post-season Schedules">
+		<param name="Local" value="Generating_Post-season_Schedules.htm">
+		<param name="Name" value="Players: DMB Statistics">
+		<param name="Local" value="Players_DMB_Statistics.htm">
+		<param name="Name" value="Resetting Postseason Rosters">
+		<param name="Local" value="Resetting_postseason_rosters.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="power rating">
+		<param name="Name" value="Players: Offensive Ratings">
+		<param name="Local" value="Players_Offensive_Ratings.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="pre-season roster">
+		<param name="Name" value="Roster / manager profile window">
+		<param name="Local" value="Roster_mp_window.htm">
+		<param name="Name" value="Rosters">
+		<param name="Local" value="Viewing%20the%20Roster%20and%20Manager.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="primary position">
+		<param name="Name" value="Players: General information">
+		<param name="Local" value="Player_general_info.htm">
+		<param name="Name" value="Creating a New Player">
+		<param name="Local" value="Creating%20a%20New%20Player.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="print">
+		<param name="Name" value="Printing Reports">
+		<param name="Local" value="Printing_Reports.htm">
+		<param name="Name" value="Displaying Reports on the Screen">
+		<param name="Local" value="Displaying_Reports_on_the_Screen.htm">
+		<param name="Name" value="Generating Reports">
+		<param name="Local" value="Generating_Reports.htm">
+		<param name="Name" value="Overview of Reports">
+		<param name="Local" value="Overview_of_Reports.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="profile">
+		<param name="Name" value="The Benches">
+		<param name="Local" value="The_benches.htm">
+		<param name="Name" value="Organizer Overview">
+		<param name="Local" value="Overview%20of%20New%20Items.htm">
+		<param name="Name" value="Player Profiles">
+		<param name="Local" value="Player_Profiles.htm">
+		<param name="Name" value="Draft window">
+		<param name="Local" value="Draft_window.htm">
+		<param name="Name" value="Overview of Rosters and Profiles">
+		<param name="Local" value="Overview_of_Rosters_and_Profiles.htm">
+		<param name="Name" value="Rosters">
+		<param name="Local" value="Viewing%20the%20Roster%20and%20Manager.htm">
+		<param name="Name" value="Pitching">
+		<param name="Local" value="Pitching.htm">
+		<param name="Name" value="Depth charts page">
+		<param name="Local" value="Depth_charts_page.htm">
+		<param name="Name" value="Lineups Window Layout and Tools">
+		<param name="Local" value="Lineups_Window_Layout_and_Tools.htm">
+		<param name="Name" value="Selecting a Starting Pitcher">
+		<param name="Local" value="Selecting_a_Starting_Pitcher.htm">
+		<param name="Name" value="Lineup Selection Making Substitutions During a Game">
+		<param name="Local" value="Lineup_Selection_Making_Substitutions_During_a_Game.htm">
+		<param name="Name" value="Players: Pitcher Profile">
+		<param name="Local" value="Players__Pitcher_Profile.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="promote">
+		<param name="Name" value="Rosters">
+		<param name="Local" value="Viewing%20the%20Roster%20and%20Manager.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Quick Play">
+		<param name="Name" value="Exhibition Game Options">
+		<param name="Local" value="Exhibition_game_options.htm">
+		<param name="Name" value="Scheduled Game Options">
+		<param name="Local" value="Scheduled_Game_Options.htm">
+		<param name="Name" value="Other Options">
+		<param name="Local" value="Other_Options.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="range rating">
+		<param name="Name" value="Players: Defensive Ratings">
+		<param name="Local" value="Players_Defensive_Ratings.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="rating">
+		<param name="Name" value="The Diamond">
+		<param name="Local" value="The%20Diamond.htm">
+		<param name="Name" value="Players: Ratings Overview">
+		<param name="Local" value="Player_Ratings_overview.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="ratings">
+		<param name="Name" value="Overview of Players">
+		<param name="Local" value="Players_Overview.htm">
+		<param name="Name" value="Players: Offensive Ratings">
+		<param name="Local" value="Players_Offensive_Ratings.htm">
+		<param name="Name" value="Players: Defensive Ratings">
+		<param name="Local" value="Players_Defensive_Ratings.htm">
+		<param name="Name" value="Players: Pitching Ratings">
+		<param name="Local" value="Players_Pitching_Ratings.htm">
+		<param name="Name" value="Players: Injury Ratings">
+		<param name="Local" value="Players_Injury_Ratings.htm">
+		<param name="Name" value="Creating a New Player">
+		<param name="Local" value="Creating%20a%20New%20Player.htm">
+		<param name="Name" value="Player Profiles">
+		<param name="Local" value="Player_Profiles.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="real-life lineups">
+		<param name="Name" value="Lineup Selection Using Real-life Lineups">
+		<param name="Local" value="Lineup_Selection_Using_Real-life_Lineups.htm">
+		<param name="Name" value="Selecting the Lineup">
+		<param name="Local" value="Selecting_the_Lineup.htm">
+		<param name="Name" value="Lineup Selection Making Substitutions During a Game">
+		<param name="Local" value="Lineup_Selection_Making_Substitutions_During_a_Game.htm">
+		<param name="Name" value="Real-life transactions and lineups">
+		<param name="Local" value="Real-life_transactions_and_lineups.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="real-life roster">
+		<param name="Name" value="Overview of Schedules">
+		<param name="Local" value="Overview_of_Schedules.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="real-life transaction">
+		<param name="Name" value="Converting Databases">
+		<param name="Local" value="Converting_Databases.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="real-life transactions">
+		<param name="Name" value="Leagues: Rules and Options">
+		<param name="Local" value="League_rules_and_options.htm">
+		<param name="Name" value="Editing Transactions">
+		<param name="Local" value="Editing_Transactions.htm">
+		<param name="Name" value="Rosters">
+		<param name="Local" value="Viewing%20the%20Roster%20and%20Manager.htm">
+		<param name="Name" value="Lineup Selection Using Real-life Lineups">
+		<param name="Local" value="Lineup_Selection_Using_Real-life_Lineups.htm">
+		<param name="Name" value="Setting up the League">
+		<param name="Local" value="Setting_up_the_League.htm">
+		<param name="Name" value="Restarting a Season">
+		<param name="Local" value="Restarting_a_Season.htm">
+		<param name="Name" value="Real-life transactions and lineups">
+		<param name="Local" value="Real-life_transactions_and_lineups.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="real-life transactions and lineups">
+		<param name="Name" value="Leagues: Rules and Options">
+		<param name="Local" value="League_rules_and_options.htm">
+		<param name="Name" value="Overview of Schedules">
+		<param name="Local" value="Overview_of_Schedules.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="rebuild">
+		<param name="Name" value="Rebuilding Database Indices">
+		<param name="Local" value="Rebuilding_Database_Indices.htm">
+		<param name="Name" value="Updating Streaks and Usages">
+		<param name="Local" value="Updating_Streaks_and_Usages.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="release">
+		<param name="Name" value="Draft Preparation">
+		<param name="Local" value="Draft_Preparation.htm">
+		<param name="Name" value="Rosters">
+		<param name="Local" value="Viewing%20the%20Roster%20and%20Manager.htm">
+		<param name="Name" value="Releasing Players">
+		<param name="Local" value="Releasing_Players.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="remote user">
+		<param name="Name" value="NetPlay Overview">
+		<param name="Local" value="NetPlay_Overview.htm">
+		<param name="Name" value="Connecting to the Host">
+		<param name="Local" value="Connecting_to_the_Host.htm">
+		<param name="Name" value="Playing a Game">
+		<param name="Local" value="Playing_a_Game.htm">
+		<param name="Name" value="When a Game is Over">
+		<param name="Local" value="When_a_Game_is_Over.htm">
+		<param name="Name" value="Disconnecting">
+		<param name="Local" value="Disconnecting.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="repertoire">
+		<param name="Name" value="Players: Pitcher Profile">
+		<param name="Local" value="Players__Pitcher_Profile.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="replacement level">
+		<param name="Name" value="Leagues: Playing Time Limits">
+		<param name="Local" value="Leagues__Playing_Time_Limits.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="replay">
+		<param name="Name" value="Other Options">
+		<param name="Local" value="Other_Options.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="report">
+		<param name="Name" value="Overview of Reports">
+		<param name="Local" value="Overview_of_Reports.htm">
+		<param name="Name" value="Displaying Reports on the Screen">
+		<param name="Local" value="Displaying_Reports_on_the_Screen.htm">
+		<param name="Name" value="Saving Reports to a File">
+		<param name="Local" value="Saving_Reports_to_a_File.htm">
+		<param name="Name" value="Creating Custom Reports">
+		<param name="Local" value="Custom_Reports.htm">
+		<param name="Name" value="Adding a New Data Column">
+		<param name="Local" value="Adding_a_New_Data_Column.htm">
+		<param name="Name" value="Memorized Reports">
+		<param name="Local" value="Memorized_Reports.htm">
+		<param name="Name" value="Working with Report Groups">
+		<param name="Local" value="Working_with_Report_Groups.htm">
+		</OBJECT>
+	<UL>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="custom">
+			<param name="Name" value="Overview of Reports">
+			<param name="Local" value="Overview_of_Reports.htm">
+			<param name="Name" value="Generating Reports">
+			<param name="Local" value="Generating_Reports.htm">
+			<param name="Name" value="Displaying Reports on the Screen">
+			<param name="Local" value="Displaying_Reports_on_the_Screen.htm">
+			<param name="Name" value="Creating Custom Reports">
+			<param name="Local" value="Custom_Reports.htm">
+			<param name="Name" value="Adding a New Data Column">
+			<param name="Local" value="Adding_a_New_Data_Column.htm">
+			<param name="Name" value="Memorized Reports">
+			<param name="Local" value="Memorized_Reports.htm">
+			<param name="Name" value="Report Groups Overview">
+			<param name="Local" value="Report_Groups_Overview.htm">
+			<param name="Name" value="Overview of Web Site Generation">
+			<param name="Local" value="Overview_of_Web_Site_Generation.htm">
+			</OBJECT>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="groups">
+			<param name="Name" value="Report Groups Overview">
+			<param name="Local" value="Report_Groups_Overview.htm">
+			<param name="Name" value="Adding a Memorized Report to a Report Group">
+			<param name="Local" value="Adding_a_Memorized_Report_to_a_Report_Group.htm">
+			<param name="Name" value="Creating a Report Group">
+			<param name="Local" value="Creating_a_Report_Group.htm">
+			<param name="Name" value="Generating a report group">
+			<param name="Local" value="Generating_a_report_group.htm">
+			<param name="Name" value="Overview of Web Site Generation">
+			<param name="Local" value="Overview_of_Web_Site_Generation.htm">
+			<param name="Name" value="Generating a web site">
+			<param name="Local" value="Generating_a_web_site.htm">
+			</OBJECT>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="memorized">
+			<param name="Name" value="Overview of Reports">
+			<param name="Local" value="Overview_of_Reports.htm">
+			<param name="Name" value="Generating Reports">
+			<param name="Local" value="Generating_Reports.htm">
+			<param name="Name" value="Displaying Reports on the Screen">
+			<param name="Local" value="Displaying_Reports_on_the_Screen.htm">
+			<param name="Name" value="Memorized Reports">
+			<param name="Local" value="Memorized_Reports.htm">
+			<param name="Name" value="Adding a Memorized Report to a Report Group">
+			<param name="Local" value="Adding_a_Memorized_Report_to_a_Report_Group.htm">
+			<param name="Name" value="Report Groups Overview">
+			<param name="Local" value="Report_Groups_Overview.htm">
+			<param name="Name" value="Overview of Web Site Generation">
+			<param name="Local" value="Overview_of_Web_Site_Generation.htm">
+			<param name="Name" value="Creating a Report Group">
+			<param name="Local" value="Creating_a_Report_Group.htm">
+			</OBJECT>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="options">
+			<param name="Name" value="Overview of Reports">
+			<param name="Local" value="Overview_of_Reports.htm">
+			<param name="Name" value="Reporting Options Overview">
+			<param name="Local" value="Reporting_Options_Overview.htm">
+			<param name="Name" value="Batting Register Report Options">
+			<param name="Local" value="Batting_Register_Reports.htm">
+			<param name="Name" value="Displaying Reports on the Screen">
+			<param name="Local" value="Displaying_Reports_on_the_Screen.htm">
+			<param name="Name" value="Memorized Reports">
+			<param name="Local" value="Memorized_Reports.htm">
+			</OBJECT>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="printing">
+			<param name="Name" value="Overview of Reports">
+			<param name="Local" value="Overview_of_Reports.htm">
+			<param name="Name" value="Displaying Reports on the Screen">
+			<param name="Local" value="Displaying_Reports_on_the_Screen.htm">
+			<param name="Name" value="Printing Reports">
+			<param name="Local" value="Printing_Reports.htm">
+			<param name="Name" value="Generating a report group">
+			<param name="Local" value="Generating_a_report_group.htm">
+			<param name="Name" value="Report Groups Overview">
+			<param name="Local" value="Report_Groups_Overview.htm">
+			<param name="Name" value="Generating Reports">
+			<param name="Local" value="Generating_Reports.htm">
+			</OBJECT>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="standard">
+			<param name="Name" value="Overview of Reports">
+			<param name="Local" value="Overview_of_Reports.htm">
+			<param name="Name" value="Generating Reports">
+			<param name="Local" value="Generating_Reports.htm">
+			<param name="Name" value="Displaying Reports on the Screen">
+			<param name="Local" value="Displaying_Reports_on_the_Screen.htm">
+			<param name="Name" value="Memorized Reports">
+			<param name="Local" value="Memorized_Reports.htm">
+			</OBJECT>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="time period">
+			<param name="Name" value="Overview of Reports">
+			<param name="Local" value="Overview_of_Reports.htm">
+			</OBJECT>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="web">
+			<param name="Name" value="Generating a web site">
+			<param name="Local" value="Generating_a_web_site.htm">
+			<param name="Name" value="Overview of Web Site Generation">
+			<param name="Local" value="Overview_of_Web_Site_Generation.htm">
+			</OBJECT>
+	</UL>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="reserve roster">
+		<param name="Name" value="Rosters">
+		<param name="Local" value="Viewing%20the%20Roster%20and%20Manager.htm">
+		<param name="Name" value="Manager profile generator">
+		<param name="Local" value="Manager_profile_generator.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="reset">
+		<param name="Name" value="Resetting player usage">
+		<param name="Local" value="Resetting_player_usage.htm">
+		<param name="Name" value="Resetting Postseason Rosters">
+		<param name="Local" value="Resetting_postseason_rosters.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="rest">
+		<param name="Name" value="Catcher fatigue">
+		<param name="Local" value="Catcher_fatigue.htm">
+		<param name="Name" value="Players: Pitching Ratings">
+		<param name="Local" value="Players_Pitching_Ratings.htm">
+		<param name="Name" value="Players: Injury and Usage Info">
+		<param name="Local" value="Players_Injury_and_Usage_Info.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="restart">
+		<param name="Name" value="Restarting a Season">
+		<param name="Local" value="Restarting_a_Season.htm">
+		<param name="Name" value="Real-life transactions and lineups">
+		<param name="Local" value="Real-life_transactions_and_lineups.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="restore">
+		<param name="Name" value="What is a Database?">
+		<param name="Local" value="What_is_a_Database.htm">
+		<param name="Name" value="Restoring Your Data">
+		<param name="Local" value="Restoring%20Your%20Data.htm">
+		<param name="Name" value="Working with draft picks">
+		<param name="Local" value="Working_with_draft_picks.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="resuming a saved game">
+		<param name="Name" value="Resuming a saved game">
+		<param name="Local" value="Resuming_a_saved_game.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="role">
+		<param name="Name" value="Players: General information">
+		<param name="Local" value="Player_general_info.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Roof">
+		<param name="Name" value="Modify Weather">
+		<param name="Local" value="Modify_Weather.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="roster">
+		<param name="Name" value="Overview of Teams">
+		<param name="Local" value="Overview_of_Teams.htm">
+		<param name="Name" value="Overview of Players">
+		<param name="Local" value="Players_Overview.htm">
+		<param name="Name" value="Overview of Drafts">
+		<param name="Local" value="Overview_of_Drafts.htm">
+		<param name="Name" value="Draft window">
+		<param name="Local" value="Draft_window.htm">
+		<param name="Name" value="Overview of Rosters and Profiles">
+		<param name="Local" value="Overview_of_Rosters_and_Profiles.htm">
+		<param name="Name" value="Roster / manager profile window">
+		<param name="Local" value="Roster_mp_window.htm">
+		<param name="Name" value="Rosters">
+		<param name="Local" value="Viewing%20the%20Roster%20and%20Manager.htm">
+		<param name="Name" value="Pitching">
+		<param name="Local" value="Pitching.htm">
+		<param name="Name" value="Saved lineups page">
+		<param name="Local" value="Saved_lineups_page.htm">
+		<param name="Name" value="Depth charts page">
+		<param name="Local" value="Depth_charts_page.htm">
+		<param name="Name" value="Lineups Window Layout and Tools">
+		<param name="Local" value="Lineups_Window_Layout_and_Tools.htm">
+		<param name="Name" value="Selecting the Lineup">
+		<param name="Local" value="Selecting_the_Lineup.htm">
+		<param name="Name" value="Exporting Statistics">
+		<param name="Local" value="Exporting_Statistics.htm">
+		<param name="Name" value="Importing Statistics">
+		<param name="Local" value="Importing_Statistics.htm">
+		<param name="Name" value="Restarting a Season">
+		<param name="Local" value="Restarting_a_Season.htm">
+		<param name="Name" value="Real-life transactions and lineups">
+		<param name="Local" value="Real-life_transactions_and_lineups.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="roster move">
+		<param name="Name" value="Editing Transactions">
+		<param name="Local" value="Editing_Transactions.htm">
+		<param name="Name" value="Overview of Rosters and Profiles">
+		<param name="Local" value="Overview_of_Rosters_and_Profiles.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="roster moves">
+		<param name="Name" value="Lineup Selection Using Real-life Lineups">
+		<param name="Local" value="Lineup_Selection_Using_Real-life_Lineups.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="roster status code">
+		<param name="Name" value="Rosters">
+		<param name="Local" value="Viewing%20the%20Roster%20and%20Manager.htm">
+		<param name="Name" value="Restarting a Season">
+		<param name="Local" value="Restarting_a_Season.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="rotation size">
+		<param name="Name" value="Pitching Chart">
+		<param name="Local" value="Pitching_Chart.htm">
+		<param name="Name" value="Pitching">
+		<param name="Local" value="Pitching.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="round">
+		<param name="Name" value="Creating a Draft">
+		<param name="Local" value="Creating_a_Draft.htm">
+		<param name="Name" value="Draft window">
+		<param name="Local" value="Draft_window.htm">
+		<param name="Name" value="Working with draft picks">
+		<param name="Local" value="Working_with_draft_picks.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="router">
+		<param name="Name" value="Firewalls">
+		<param name="Local" value="Firewalls.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="rules">
+		<param name="Name" value="Leagues: Overview">
+		<param name="Local" value="Leagues_Overview.htm">
+		<param name="Name" value="Leagues: Rules and Options">
+		<param name="Local" value="League_rules_and_options.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="running">
+		<param name="Name" value="Baserunning Decisions">
+		<param name="Local" value="Baserunning_Decisions.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="running rating">
+		<param name="Name" value="Players: Offensive Ratings">
+		<param name="Local" value="Players_Offensive_Ratings.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="sacrifice bunt">
+		<param name="Name" value="Players: Offensive Ratings">
+		<param name="Local" value="Players_Offensive_Ratings.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="sacrifice fly rule">
+		<param name="Name" value="Leagues: Rules and Options">
+		<param name="Local" value="League_rules_and_options.htm">
+		<param name="Name" value="Sacrifice Fly Rules">
+		<param name="Local" value="Sacrifice_Fly_Rules.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="salary">
+		<param name="Name" value="Migrating a Database">
+		<param name="Local" value="Migrating%20a%20Database.htm">
+		<param name="Name" value="Players: General information">
+		<param name="Local" value="Player_general_info.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="saved game">
+		<param name="Name" value="Saving a game in progress">
+		<param name="Local" value="Saving_a_game_in_progress.htm">
+		<param name="Name" value="Resuming a saved game">
+		<param name="Local" value="Resuming_a_saved_game.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="saved lineup">
+		<param name="Name" value="Saved Lineups">
+		<param name="Local" value="Saved_Lineups.htm">
+		<param name="Name" value="Saved lineups page">
+		<param name="Local" value="Saved_lineups_page.htm">
+		<param name="Name" value="Depth charts page">
+		<param name="Local" value="Depth_charts_page.htm">
+		<param name="Name" value="Selecting the Lineup">
+		<param name="Local" value="Selecting_the_Lineup.htm">
+		<param name="Name" value="Lineup Selection Making Substitutions During a Game">
+		<param name="Local" value="Lineup_Selection_Making_Substitutions_During_a_Game.htm">
+		<param name="Name" value="Lineup Selection: Loading Saved Lineups">
+		<param name="Local" value="Loading_Saved_Lineups.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="saving a game">
+		<param name="Name" value="Saving a game in progress">
+		<param name="Local" value="Saving_a_game_in_progress.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Saving Game Data">
+		<param name="Name" value="Saving Game Data">
+		<param name="Local" value="Saving_Game_Data.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="schedule">
+		<param name="Name" value="Converting Databases">
+		<param name="Local" value="Converting_Databases.htm">
+		<param name="Name" value="Leagues: General information">
+		<param name="Local" value="Leagues_general_info.htm">
+		<param name="Name" value="Leagues: Post Season">
+		<param name="Local" value="Leagues_Post_Season.htm">
+		<param name="Name" value="Creating a New League">
+		<param name="Local" value="Creating_a_New_League.htm">
+		<param name="Name" value="Organizations: General Information">
+		<param name="Local" value="Org_general_info.htm">
+		<param name="Name" value="Overview of Schedules">
+		<param name="Local" value="Overview_of_Schedules.htm">
+		<param name="Name" value="Creating a New Schedule">
+		<param name="Local" value="Creating_a_New_Schedule.htm">
+		<param name="Name" value="Schedule Editing">
+		<param name="Local" value="Schedule_Editing.htm">
+		<param name="Name" value="Copying games">
+		<param name="Local" value="Copy_games.htm">
+		<param name="Name" value="Schedule Generation">
+		<param name="Local" value="Schedule_Generation.htm">
+		<param name="Name" value="Generating Post-season Schedules">
+		<param name="Local" value="Generating_Post-season_Schedules.htm">
+		<param name="Name" value="Importing and Exporting Schedules">
+		<param name="Local" value="Importing_and_Exporting_Schedules.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="schedule editor">
+		<param name="Name" value="Schedule Editing">
+		<param name="Local" value="Schedule_Editing.htm">
+		<param name="Name" value="Adding and Deleting Games">
+		<param name="Local" value="Adding_and_Deleting_Games.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="schedule generation">
+		<param name="Name" value="Schedule Editing">
+		<param name="Local" value="Schedule_Editing.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="schedule generator">
+		<param name="Name" value="Scheduling Tools">
+		<param name="Local" value="Scheduling_Tools.htm">
+		<param name="Name" value="Schedule Generation">
+		<param name="Local" value="Schedule_Generation.htm">
+		<param name="Name" value="Generating Post-season Schedules">
+		<param name="Local" value="Generating_Post-season_Schedules.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="schedule template">
+		<param name="Name" value="Overview of Schedules">
+		<param name="Local" value="Overview_of_Schedules.htm">
+		<param name="Name" value="Scheduling Tools">
+		<param name="Local" value="Scheduling_Tools.htm">
+		<param name="Name" value="Schedule Templates">
+		<param name="Local" value="Schedule_Templates.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="scheduled game">
+		<param name="Name" value="Play Date">
+		<param name="Local" value="Play_Date.htm">
+		<param name="Name" value="Overview of Games">
+		<param name="Local" value="Overview_of_Scheduled_and_Exhibition_Games.htm">
+		<param name="Name" value="Managers: Human or Computer">
+		<param name="Local" value="Managers_Human_or_Computer.htm">
+		<param name="Name" value="Scheduled game window">
+		<param name="Local" value="Scheduled_game_window.htm">
+		<param name="Name" value="Starting scheduled games">
+		<param name="Local" value="Starting_scheduled_games.htm">
+		<param name="Name" value="Scheduled Game Options">
+		<param name="Local" value="Scheduled_Game_Options.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Scheduled pitchers">
+		<param name="Name" value="Lineup Selection Making Substitutions During a Game#scheduled_pitchers">
+		<param name="Local" value="Lineup_Selection_Making_Substitutions_During_a_Game.htm#scheduled_pitchers">
+		<param name="Name" value="Selecting a Starting Pitcher#scheduled_pitchers">
+		<param name="Local" value="Selecting_a_Starting_Pitcher.htm#scheduled_pitchers">
+		<param name="Name" value="Selecting the Lineup#scheduled_pitchers">
+		<param name="Local" value="Selecting_the_Lineup.htm#scheduled_pitchers">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="scope">
+		<param name="Name" value="Creating a New Schedule">
+		<param name="Local" value="Creating_a_New_Schedule.htm">
+		<param name="Name" value="Generating Reports">
+		<param name="Local" value="Generating_Reports.htm">
+		<param name="Name" value="Displaying Reports on the Screen">
+		<param name="Local" value="Displaying_Reports_on_the_Screen.htm">
+		<param name="Name" value="Reporting Options Overview">
+		<param name="Local" value="Reporting_Options_Overview.htm">
+		<param name="Name" value="Resetting player usage">
+		<param name="Local" value="Resetting_player_usage.htm">
+		<param name="Name" value="Generating Manager Profiles">
+		<param name="Local" value="Generating_Manager_Profiles.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="score">
+		<param name="Name" value="Scheduled Games">
+		<param name="Local" value="Scheduled_Games.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="scoreboard">
+		<param name="Name" value="The Scoreboard">
+		<param name="Local" value="The%20Game%20Score.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="scoresheet">
+		<param name="Name" value="The Boxscore and Scorecard Tabs">
+		<param name="Local" value="The%20Boxscore%20and%20Scorecard%20Tabs.htm">
+		<param name="Name" value="Sample Scorecard">
+		<param name="Local" value="Sample_Scoresheet.htm">
+		<param name="Name" value="Saving Game Data">
+		<param name="Local" value="Saving_Game_Data.htm">
+		<param name="Name" value="Converting Databases">
+		<param name="Local" value="Converting_Databases.htm">
+		<param name="Name" value="Leagues: Rules and Options">
+		<param name="Local" value="League_rules_and_options.htm">
+		<param name="Name" value="Scheduled game window">
+		<param name="Local" value="Scheduled_game_window.htm">
+		<param name="Name" value="Special Events">
+		<param name="Local" value="Special_Events.htm">
+		<param name="Name" value="Game Window">
+		<param name="Local" value="Game_Window.htm">
+		<param name="Name" value="Other Options">
+		<param name="Local" value="Other_Options.htm">
+		<param name="Name" value="Exporting a League Database">
+		<param name="Local" value="Exporting_a_League_Database.htm">
+		<param name="Name" value="Restarting a Season">
+		<param name="Local" value="Restarting_a_Season.htm">
+		<param name="Name" value="Reading the scoresheet">
+		<param name="Local" value="Reading_the_scoresheet.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="season">
+		<param name="Name" value="Restarting a Season">
+		<param name="Local" value="Restarting_a_Season.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="season disk">
+		<param name="Name" value="What is a Database?">
+		<param name="Local" value="What_is_a_Database.htm">
+		<param name="Name" value="Installing a Season Disk">
+		<param name="Local" value="Installing_a_season_disk.htm">
+		<param name="Name" value="Migrating a Database">
+		<param name="Local" value="Migrating%20a%20Database.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="season stage">
+		<param name="Name" value="Players: DMB Statistics">
+		<param name="Local" value="Players_DMB_Statistics.htm">
+		<param name="Name" value="Leagues: General information">
+		<param name="Local" value="Leagues_general_info.htm">
+		<param name="Name" value="Organizations: General Information">
+		<param name="Local" value="Org_general_info.htm">
+		<param name="Name" value="Generating Reports">
+		<param name="Local" value="Generating_Reports.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="section">
+		<param name="Name" value="Creating Custom Reports">
+		<param name="Local" value="Custom_Reports.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Selecting">
+		<param name="Name" value="Selecting Multiple Items in a List">
+		<param name="Local" value="selecting_multiple_items.htm">
+		</OBJECT>
+	<UL>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Multiple Items">
+			<param name="Name" value="Selecting Multiple Items in a List">
+			<param name="Local" value="selecting_multiple_items.htm">
+			<param name="Name" value="Organizer Overview">
+			<param name="Local" value="Overview%20of%20New%20Items.htm">
+			</OBJECT>
+	</UL>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="series">
+		<param name="Name" value="Leagues: Post Season">
+		<param name="Local" value="Leagues_Post_Season.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="series format">
+		<param name="Name" value="Leagues: Post Season">
+		<param name="Local" value="Leagues_Post_Season.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="setup men">
+		<param name="Name" value="Pitching Chart">
+		<param name="Local" value="Pitching_Chart.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Shift-click">
+		<param name="Name" value="Selecting Multiple Items in a List">
+		<param name="Local" value="selecting_multiple_items.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Show all pitches">
+		<param name="Name" value="Exhibition Game Options">
+		<param name="Local" value="Exhibition_game_options.htm">
+		<param name="Name" value="Scheduled Game Options">
+		<param name="Local" value="Scheduled_Game_Options.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Show all plays">
+		<param name="Name" value="Exhibition Game Options">
+		<param name="Local" value="Exhibition_game_options.htm">
+		<param name="Name" value="Scheduled Game Options">
+		<param name="Local" value="Scheduled_Game_Options.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="sign">
+		<param name="Name" value="Rosters">
+		<param name="Local" value="Viewing%20the%20Roster%20and%20Manager.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Sky">
+		<param name="Name" value="Modify Weather">
+		<param name="Local" value="Modify_Weather.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="sort sequence">
+		<param name="Name" value="Creating Custom Reports">
+		<param name="Local" value="Custom_Reports.htm">
+		<param name="Name" value="Adding a New Data Column">
+		<param name="Local" value="Adding_a_New_Data_Column.htm">
+		<param name="Name" value="Reporting Options Overview">
+		<param name="Local" value="Reporting_Options_Overview.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="special event">
+		<param name="Name" value="Starting scheduled games">
+		<param name="Local" value="Starting_scheduled_games.htm">
+		<param name="Name" value="Special Events">
+		<param name="Local" value="Special_Events.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="spot start percentage">
+		<param name="Name" value="Depth charts page">
+		<param name="Local" value="Depth_charts_page.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="spot starter">
+		<param name="Name" value="Pitching Chart">
+		<param name="Local" value="Pitching_Chart.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="squeeze bunt">
+		<param name="Name" value="Players: Offensive Ratings">
+		<param name="Local" value="Players_Offensive_Ratings.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="standard report">
+		<param name="Name" value="Overview of Reports">
+		<param name="Local" value="Overview_of_Reports.htm">
+		<param name="Name" value="Generating Reports">
+		<param name="Local" value="Generating_Reports.htm">
+		<param name="Name" value="Displaying Reports on the Screen">
+		<param name="Local" value="Displaying_Reports_on_the_Screen.htm">
+		<param name="Name" value="Memorized Reports">
+		<param name="Local" value="Memorized_Reports.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="starting lineup">
+		<param name="Name" value="Lineup Overview">
+		<param name="Local" value="Lineup_Overview.htm">
+		<param name="Name" value="Overview of lineup selection">
+		<param name="Local" value="Setting_Lineups.htm">
+		<param name="Name" value="Lineup Selection Using Real-life Lineups">
+		<param name="Local" value="Lineup_Selection_Using_Real-life_Lineups.htm">
+		<param name="Name" value="Selecting the Lineup">
+		<param name="Local" value="Selecting_the_Lineup.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="starting lineups">
+		<param name="Name" value="Managers">
+		<param name="Local" value="Managers.htm">
+		<param name="Name" value="Advanced Tutorial Setup">
+		<param name="Local" value="Advanced%20Tutorial%20Setup.htm">
+		<param name="Name" value="Lineup Selection: Loading Saved Lineups">
+		<param name="Local" value="Loading_Saved_Lineups.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="starting pitcher">
+		<param name="Name" value="Lineup Overview">
+		<param name="Local" value="Lineup_Overview.htm">
+		<param name="Name" value="Starting Pitchers">
+		<param name="Local" value="Setting%20the%20Lineup.htm">
+		<param name="Name" value="Editing Game Results">
+		<param name="Local" value="Editing_Game_Results.htm">
+		<param name="Name" value="Overview of lineup selection">
+		<param name="Local" value="Setting_Lineups.htm">
+		<param name="Name" value="Selecting a Starting Pitcher">
+		<param name="Local" value="Selecting_a_Starting_Pitcher.htm">
+		<param name="Name" value="Starting Pitcher As DH">
+		<param name="Local" value="Starting_Pitcher_As_DH.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="starting pitchers">
+		<param name="Name" value="Lineup Selection Making Substitutions During a Game#scheduled_pitchers">
+		<param name="Local" value="Lineup_Selection_Making_Substitutions_During_a_Game.htm#scheduled_pitchers">
+		<param name="Name" value="Selecting a Starting Pitcher#scheduled_pitchers">
+		<param name="Local" value="Selecting_a_Starting_Pitcher.htm#scheduled_pitchers">
+		<param name="Name" value="Selecting the Lineup#scheduled_pitchers">
+		<param name="Local" value="Selecting_the_Lineup.htm#scheduled_pitchers">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="starting rotation">
+		<param name="Name" value="Pitching Chart">
+		<param name="Local" value="Pitching_Chart.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="statistic">
+		<param name="Name" value="Converting Databases">
+		<param name="Local" value="Converting_Databases.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="statistics">
+		<param name="Name" value="Overview of Players">
+		<param name="Local" value="Players_Overview.htm">
+		<param name="Name" value="Players: Real-life Statistics">
+		<param name="Local" value="Player_Real-life_Statistics.htm">
+		<param name="Name" value="Players: DMB Statistics">
+		<param name="Local" value="Players_DMB_Statistics.htm">
+		<param name="Name" value="Modifying a Player">
+		<param name="Local" value="Modifying_a_Player.htm">
+		<param name="Name" value="Player Profiles">
+		<param name="Local" value="Player_Profiles.htm">
+		<param name="Name" value="Eras General Information">
+		<param name="Local" value="Eras_General_Information.htm">
+		<param name="Name" value="Editing Game Results">
+		<param name="Local" value="Editing_Game_Results.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="status">
+		<param name="Name" value="Player Profiles">
+		<param name="Local" value="Player_Profiles.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="status code">
+		<param name="Name" value="Lineup Overview">
+		<param name="Local" value="Lineup_Overview.htm">
+		<param name="Name" value="Starting Pitchers">
+		<param name="Local" value="Setting%20the%20Lineup.htm">
+		<param name="Name" value="Player Status Codes">
+		<param name="Local" value="Player_Status_Codes.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="steal">
+		<param name="Name" value="Tendencies">
+		<param name="Local" value="Tendencies.htm">
+		<param name="Name" value="Offense Tactics">
+		<param name="Local" value="Offense_Tactics.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="steal rating">
+		<param name="Name" value="Players: Offensive Ratings">
+		<param name="Local" value="Players_Offensive_Ratings.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="stoplight">
+		<param name="Name" value="NetPlay Overview">
+		<param name="Local" value="NetPlay_Overview.htm">
+		<param name="Name" value="Playing a Game">
+		<param name="Local" value="Playing_a_Game.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="substitution">
+		<param name="Name" value="Overview of lineup selection">
+		<param name="Local" value="Setting_Lineups.htm">
+		<param name="Name" value="Lineup Selection Making Substitutions During a Game">
+		<param name="Local" value="Lineup_Selection_Making_Substitutions_During_a_Game.htm">
+		<param name="Name" value="Warmups and Substitutions">
+		<param name="Local" value="Warmups_and_Substitutions.htm">
+		<param name="Name" value="The Benches">
+		<param name="Local" value="The_benches.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="substitutions">
+		<param name="Name" value="Advanced Tutorial Setup">
+		<param name="Local" value="Advanced%20Tutorial%20Setup.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="swing away">
+		<param name="Name" value="Offense Tactics">
+		<param name="Local" value="Offense_Tactics.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Tactics">
+		<param name="Name" value="The Diamond">
+		<param name="Local" value="The%20Diamond.htm">
+		<param name="Name" value="Offense Tactics">
+		<param name="Local" value="Playing_Offense.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="team">
+		<param name="Name" value="Converting Databases">
+		<param name="Local" value="Converting_Databases.htm">
+		<param name="Name" value="Overview of Teams">
+		<param name="Local" value="Overview_of_Teams.htm">
+		<param name="Name" value="Teams">
+		<param name="Local" value="Creating%20a%20New%20Team.htm">
+		<param name="Name" value="Importing a Team">
+		<param name="Local" value="Importing_a_Team.htm">
+		<param name="Name" value="Leagues: League teams">
+		<param name="Local" value="Leagues_teams_tab.htm">
+		<param name="Name" value="Overview of Drafts">
+		<param name="Local" value="Overview_of_Drafts.htm">
+		<param name="Name" value="Roster / manager profile window">
+		<param name="Local" value="Roster_mp_window.htm">
+		<param name="Name" value="Rosters">
+		<param name="Local" value="Viewing%20the%20Roster%20and%20Manager.htm">
+		<param name="Name" value="Restarting a Season">
+		<param name="Local" value="Restarting_a_Season.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="team-specific record">
+		<param name="Name" value="Migrating a Database">
+		<param name="Local" value="Migrating%20a%20Database.htm">
+		<param name="Name" value="Overview of Players">
+		<param name="Local" value="Players_Overview.htm">
+		<param name="Name" value="Players: General information">
+		<param name="Local" value="Player_general_info.htm">
+		<param name="Name" value="Draft Preparation">
+		<param name="Local" value="Draft_Preparation.htm">
+		<param name="Name" value="Deleting team-specific records">
+		<param name="Local" value="Deleting_team-specific_records.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Temperature">
+		<param name="Name" value="Modify Weather">
+		<param name="Local" value="Modify_Weather.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Text">
+		<param name="See Also" value="Text">
+		</OBJECT>
+	<UL>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="setting preferences">
+			<param name="Name" value="Color and Text">
+			<param name="Local" value="Color%20and%20Text.htm">
+			<param name="Name" value="Exhibition Game Options">
+			<param name="Local" value="Exhibition_game_options.htm">
+			<param name="Name" value="Scheduled Game Options">
+			<param name="Local" value="Scheduled_Game_Options.htm">
+			</OBJECT>
+	</UL>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="text file">
+		<param name="Name" value="Overview of Reports">
+		<param name="Local" value="Overview_of_Reports.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="text size">
+		<param name="Name" value="Game view preferences">
+		<param name="Local" value="Game_view_preferences.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="throwing">
+		<param name="Name" value="Advanced Tutorial Setup">
+		<param name="Local" value="Advanced%20Tutorial%20Setup.htm">
+		<param name="Name" value="Baserunning Decisions">
+		<param name="Local" value="Baserunning_Decisions.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="throwing rating">
+		<param name="Name" value="Players: Defensive Ratings">
+		<param name="Local" value="Players_Defensive_Ratings.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="throws">
+		<param name="Name" value="Players: General information">
+		<param name="Local" value="Player_general_info.htm">
+		<param name="Name" value="Players: Pitcher Profile">
+		<param name="Local" value="Players__Pitcher_Profile.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="tired">
+		<param name="Name" value="Catcher fatigue">
+		<param name="Local" value="Catcher_fatigue.htm">
+		<param name="Name" value="Players: Pitching Ratings">
+		<param name="Local" value="Players_Pitching_Ratings.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Tools">
+		<param name="Name" value="Restarting a Season">
+		<param name="Local" value="Restarting_a_Season.htm">
+		<param name="Name" value="Resetting player usage">
+		<param name="Local" value="Resetting_player_usage.htm">
+		<param name="Name" value="Trading Players">
+		<param name="Local" value="Trading_Players.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="trade">
+		<param name="Name" value="Overview of Drafts">
+		<param name="Local" value="Overview_of_Drafts.htm">
+		<param name="Name" value="Working with draft picks">
+		<param name="Local" value="Working_with_draft_picks.htm">
+		<param name="Name" value="Trading Players">
+		<param name="Local" value="Trading_Players.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="traffic light">
+		<param name="Name" value="NetPlay Overview">
+		<param name="Local" value="NetPlay_Overview.htm">
+		<param name="Name" value="Playing a Game">
+		<param name="Local" value="Playing_a_Game.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="transaction">
+		<param name="Name" value="Editing Transactions">
+		<param name="Local" value="Editing_Transactions.htm">
+		<param name="Name" value="Exporting Statistics">
+		<param name="Local" value="Exporting_Statistics.htm">
+		<param name="Name" value="Importing Statistics">
+		<param name="Local" value="Importing_Statistics.htm">
+		<param name="Name" value="Restarting a Season">
+		<param name="Local" value="Restarting_a_Season.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="transaction log">
+		<param name="Name" value="Converting Databases">
+		<param name="Local" value="Converting_Databases.htm">
+		<param name="Name" value="Restarting a Season">
+		<param name="Local" value="Restarting_a_Season.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="transfer">
+		<param name="Name" value="Transfers: Overview">
+		<param name="Local" value="Transfers_Overview.htm">
+		<param name="Name" value="Setting up the League">
+		<param name="Local" value="Setting_up_the_League.htm">
+		<param name="Name" value="Exporting a League Database">
+		<param name="Local" value="Exporting_a_League_Database.htm">
+		<param name="Name" value="Installing a League Database">
+		<param name="Local" value="Installing_a_League_Database.htm">
+		<param name="Name" value="Creating a League Database">
+		<param name="Local" value="Creating_a_League_Database.htm">
+		<param name="Name" value="Exporting Statistics">
+		<param name="Local" value="Exporting_Statistics.htm">
+		<param name="Name" value="Importing Statistics">
+		<param name="Local" value="Importing_Statistics.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="transfer file">
+		<param name="Name" value="Exporting a League Database">
+		<param name="Local" value="Exporting_a_League_Database.htm">
+		<param name="Name" value="Installing a League Database">
+		<param name="Local" value="Installing_a_League_Database.htm">
+		<param name="Name" value="Creating a League Database">
+		<param name="Local" value="Creating_a_League_Database.htm">
+		<param name="Name" value="Exporting Statistics">
+		<param name="Local" value="Exporting_Statistics.htm">
+		<param name="Name" value="Importing Statistics">
+		<param name="Local" value="Importing_Statistics.htm">
+		<param name="Name" value="Updating Streaks and Usages">
+		<param name="Local" value="Updating_Streaks_and_Usages.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="UID">
+		<param name="Name" value="Migrating a Database">
+		<param name="Local" value="Migrating%20a%20Database.htm">
+		<param name="Name" value="Players: General information">
+		<param name="Local" value="Player_general_info.htm">
+		<param name="Name" value="Creating a Team">
+		<param name="Local" value="Creating%20a%20New%20Team.htm">
+		<param name="Name" value="Parks General Information">
+		<param name="Local" value="Parks_General_Information.htm">
+		<param name="Name" value="Player UID">
+		<param name="Local" value="Player_UID.htm">
+		<param name="Name" value="Modifying a Player">
+		<param name="Local" value="Modifying_a_Player.htm">
+		<param name="Name" value="Leagues: General information">
+		<param name="Local" value="Leagues_general_info.htm">
+		<param name="Name" value="Organizations: General Information">
+		<param name="Local" value="Org_general_info.htm">
+		<param name="Name" value="Player Picture Images">
+		<param name="Local" value="Player_Picture_Images.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Universal player ID">
+		<param name="Name" value="Migrating a Database">
+		<param name="Local" value="Migrating%20a%20Database.htm">
+		<param name="Name" value="Players: General information">
+		<param name="Local" value="Player_general_info.htm">
+		<param name="Name" value="Creating a Team">
+		<param name="Local" value="Creating%20a%20New%20Team.htm">
+		<param name="Name" value="Parks General Information">
+		<param name="Local" value="Parks_General_Information.htm">
+		<param name="Name" value="Player UID">
+		<param name="Local" value="Player_UID.htm">
+		<param name="Name" value="Modifying a Player">
+		<param name="Local" value="Modifying_a_Player.htm">
+		<param name="Name" value="Leagues: General information">
+		<param name="Local" value="Leagues_general_info.htm">
+		<param name="Name" value="Organizations: General Information">
+		<param name="Local" value="Org_general_info.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="unrated">
+		<param name="Name" value="Playing out of postion">
+		<param name="Local" value="Playing_out_of_postion.htm">
+		<param name="Name" value="Players: Defensive Ratings">
+		<param name="Local" value="Players_Defensive_Ratings.htm">
+		<param name="Name" value="Players: Ratings Overview">
+		<param name="Local" value="Player_Ratings_overview.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="usage">
+		<param name="Name" value="Players: Injury and Usage Info">
+		<param name="Local" value="Players_Injury_and_Usage_Info.htm">
+		<param name="Name" value="Updating Streaks and Usages">
+		<param name="Local" value="Updating_Streaks_and_Usages.htm">
+		<param name="Name" value="Resetting player usage">
+		<param name="Local" value="Resetting_player_usage.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="usage mode (batters)">
+		<param name="Name" value="Depth Charts">
+		<param name="Local" value="Depth_Charts.htm">
+		</OBJECT>
+	<UL>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Game by game">
+			<param name="Name" value="Depth Charts">
+			<param name="Local" value="Depth_Charts.htm">
+			</OBJECT>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Track starts">
+			<param name="Name" value="Depth Charts">
+			<param name="Local" value="Depth_Charts.htm">
+			</OBJECT>
+	</UL>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="usage mode (pitchers)">
+		<param name="Name" value="Pitching Chart">
+		<param name="Local" value="Pitching_Chart.htm">
+		<param name="Name" value="Saved Lineups">
+		<param name="Local" value="Saved_Lineups.htm">
+		<param name="Name" value="Depth Charts">
+		<param name="Local" value="Depth_Charts.htm">
+		</OBJECT>
+	<UL>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Skip">
+			<param name="Name" value="Pitching Chart">
+			<param name="Local" value="Pitching_Chart.htm">
+			</OBJECT>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Strict">
+			<param name="Name" value="Pitching Chart">
+			<param name="Local" value="Pitching_Chart.htm">
+			</OBJECT>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Time">
+			<param name="Name" value="Pitching Chart">
+			<param name="Local" value="Pitching_Chart.htm">
+			<param name="Name" value="Playing time limits">
+			<param name="Local" value="Playing_time_limits.htm">
+			</OBJECT>
+	</UL>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="utility player">
+		<param name="Name" value="Depth Charts">
+		<param name="Local" value="Depth_Charts.htm">
+		<param name="Name" value="Depth charts page">
+		<param name="Local" value="Depth_charts_page.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Velocity">
+		<param name="Name" value="Players: Pitcher Profile">
+		<param name="Local" value="Players__Pitcher_Profile.htm">
+		</OBJECT>
+	<UL>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="pitcher's fastball">
+			<param name="Name" value="Players: Pitcher Profile">
+			<param name="Local" value="Players__Pitcher_Profile.htm">
+			</OBJECT>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Wind velocity">
+			<param name="Name" value="Modify Weather">
+			<param name="Local" value="Modify_Weather.htm">
+			</OBJECT>
+	</UL>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="void">
+		<param name="Name" value="Working with draft picks">
+		<param name="Local" value="Working_with_draft_picks.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="warming up">
+		<param name="Name" value="The Diamond">
+		<param name="Local" value="The%20Diamond.htm">
+		<param name="Name" value="Lineup Selection Making Substitutions During a Game">
+		<param name="Local" value="Lineup_Selection_Making_Substitutions_During_a_Game.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="weather">
+		<param name="Name" value="Game Options">
+		<param name="Local" value="Quick%20Tutorial.htm">
+		<param name="Name" value="Overview of Parks">
+		<param name="Local" value="Overview_of_Parks.htm">
+		<param name="Name" value="Parks Weather Patterns">
+		<param name="Local" value="Parks_Weather_Patterns.htm">
+		<param name="Name" value="Leagues: Rules and Options">
+		<param name="Local" value="League_rules_and_options.htm">
+		<param name="Name" value="Exhibition Game Options">
+		<param name="Local" value="Exhibition_game_options.htm">
+		<param name="Name" value="Other Options">
+		<param name="Local" value="Other_Options.htm">
+		<param name="Name" value="Weather System">
+		<param name="Local" value="Weather_System.htm">
+		<param name="Name" value="Modify Weather">
+		<param name="Local" value="Modify_Weather.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="web site">
+		<param name="Name" value="Generating a web site">
+		<param name="Local" value="Generating_a_web_site.htm">
+		<param name="Name" value="Overview of Web Site Generation">
+		<param name="Local" value="Overview_of_Web_Site_Generation.htm">
+		<param name="Name" value="HTML formatting">
+		<param name="Local" value="HTML_formatting.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="wild pitch rating">
+		<param name="Name" value="Players: Pitching Ratings">
+		<param name="Local" value="Players_Pitching_Ratings.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Wind">
+		<param name="Name" value="Modify Weather">
+		<param name="Local" value="Modify_Weather.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Wind velocity">
+		<param name="Name" value="Modify Weather">
+		<param name="Local" value="Modify_Weather.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="year">
+		<param name="Name" value="Migrating a Database">
+		<param name="Local" value="Migrating%20a%20Database.htm">
+		<param name="Name" value="Teams">
+		<param name="Local" value="Creating%20a%20New%20Team.htm">
+		<param name="Name" value="Players: General information">
+		<param name="Local" value="Player_general_info.htm">
+		<param name="Name" value="Leagues: General information">
+		<param name="Local" value="Leagues_general_info.htm">
+		<param name="Name" value="Creating a New League">
+		<param name="Local" value="Creating_a_New_League.htm">
+		<param name="Name" value="Organizations: General Information">
+		<param name="Local" value="Org_general_info.htm">
+		<param name="Name" value="Eras General Information">
+		<param name="Local" value="Eras_General_Information.htm">
+		</OBJECT>
+</UL>
+</BODY></HTML>

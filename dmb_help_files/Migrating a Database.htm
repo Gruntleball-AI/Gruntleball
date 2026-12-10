@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta http-equiv="content-type" content="text/html; charset=utf-8">
+    <title>Migrating a Database</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta content="RoboHelp by eHelp Corporation www.ehelp.com" name="generator">
+    <link href="css/default.css" rel="StyleSheet">
+    <style title="hcp" type="text/css">
+<!--
+span.hcp1 { font-weight:bold; }
+span.hcp2 { font-size:10.0pt; }
+-->
+</style>
+  </head>
+  <body>
+    <div id="topic_header">
+      <div id="topic_header_content">
+        <h1>Migrating a Database</h1>
+        <div id="topic_breadcrumb">
+          <a href="ManagingDMBDatabases.htm">Managing DMB Databases</a> ›› </div>
+      </div>
+      <div id="topic_header_nav">
+        <a href="ManagingDMBDatabases.htm"><img alt="Parent" src="img/arrow_up.png"></a>
+        <a href="Installing_a_season_disk.htm"><img alt="Previous" src="img/arrow_left.png"></a>
+        <a href="Backing%20Up%20Your%20Data.htm"><img alt="Next" src="img/arrow_right.png"></a>
+      </div>
+      <div class="clear"></div>
+    </div>
+    <p>Whether you are playing on your own or in a league with other DMB owners,
+      you may have created a fantasy league with new teams and rosters. If so,
+      you know that it can take a while to create the teams, organize them into
+      divisions and leagues, and draft the players onto their new rosters. The <span
+
+        class="hcp1">Migrate</span> command enables you to carry forward that
+      league structure and those rosters and use them again with the next annual
+      DMB Season Database.</p>
+    <p>As an example, let's assume you've finished playing a league season using
+      the 2019 Season Database and you've just installed the 2020 Season
+      Database. You want to set up your 2020 Season Database to have the same
+      league structure as in the previous season and to carry forward the
+      rosters from the previous season.</p>
+    <p>The migrate command does just that. The real-life leagues and teams are
+      deleted and replaced by the leagues and teams from your previous season.
+      The league schedule is carried forward as is, with the year updated. Any
+      player who appeared on both season databases is placed on the same roster
+      that he was on the previous season; any player on the new database that
+      wasn't on a roster the prior year is added to the free agent pool. At this
+      point, you're ready to draft rookies, free agents, and other players who
+      did not play the year before.</p>
+    <p>To use the migrate command, you must have both season databases
+      installed. The source database is the league database for the season just
+      completed, and the target database is for the next season to be played.</p>
+    <h4>Universal player IDs (UIDs)</h4>
+    <p>Migrate works only if both season databases are coded with unique
+      identifiers for each player. This is the only way that DMB can be sure
+      that two players with the same name are really the same player. It is
+      quite common to have duplicate names in the player population, so the
+      migration logic cannot rely on names alone.</p>
+    <p>Diamond Mind began coding players with unique identifiers in 1997. Just
+      about every season database that we have sold since then has these UIDs.
+      If you created a league with a database purchased prior to that date, you
+      probably won't be able to use migrate because the UIDs aren't there.</p>
+    <p><span class="hcp2">Upgrading your Season Databases for the purpose of
+        obtaining valid UIDs is not necessary because DMB now provides tools to
+        help you do this. When you <a href="Converting_Databases.htm">convert a
+          database</a> to the latest version of DMB, the program checks player
+        UIDs to make sure they are present in the converted database. If they
+        are not present, DMB tries to assign the appropriate UID based on an
+        internal historical player database. This usually accounts for most
+        players but not all.</span></p>
+    <p><span class="hcp2">For those players that are not assigned UIDs during
+        conversion (a default UID of -1 is usually assigned), DMB includes a UID
+        search command that allows you to quickly assign one. For more
+        information, see the help topic called <a href="Player_general_info.htm">Players:
+          General Information</a>.</span></p>
+    <h4>Multi-team players</h4>
+    <p>In DMB, if a player played on more than one team in real-life for a
+      season, he will have ratings for each team he played on plus one set of
+      combined ratings. Migrate works with the combined version of those
+      players. For example, if a player on a 2019 roster played on two real-life
+      teams in 2020, migrate puts the combined record for that player onto the
+      roster and leaves the team-specific records in the free agent pool.</p>
+    <h4>Manager profiles</h4>
+    <p>After successfully running migrate, your league should be ready to draft
+      rookies and free agents for the new season. After the draft, your managers
+      will need to create new manager profiles (if the computer manager will be
+      used for some or all of the league games) before beginning the new season.</p>
+    <p>You can do this using the <span class="hcp1"><a href="Generating_Manager_Profiles.htm">Generate
+          manager profiles</a></span> command on the Tools menu or by using the
+      <span class="hcp1"><a href="Overview_of_Rosters_and_Profiles.htm">Roster /
+          manager profile</a></span> command on the View menu.</p>
+    <h4>Salary Data</h4>
+    <p>Each player record in a DMB database has room for you to enter the
+      player's salary. This information is optional, but if salary information
+      is present, it might represent:</p>
+    <ul>
+      <li class="kadov-p">
+        <p>his real-life salary. (The first database to contain salary
+          information was the 1999 Season Database.)</p>
+      </li>
+      <li class="kadov-p">
+        <p>a salary assigned to this player by your league.</p>
+      </li>
+    </ul>
+    <p>The migration feature can carry the salary information forward from the
+      previous year or leave the salaries alone. It's your choice.</p>
+    <h4>Procedure</h4>
+    <p><span style="font-weight: normal;">To migrate a database:</span></p>
+    <p>1. Select <span class="hcp1">File</span> from the DMB menu bar and
+      select <span class="hcp1">Migrate</span>. The following window will
+      appear:</p>
+    <img src="images/migratedb.png" alt="" title="Migrate database">
+    <p>2. In the first pulldown list, select the <span class="hcp1">source</span>
+      database. The source database is the league database for the season that
+      you just completed.</p>
+    <p>3. In the second pulldown list, select the <span class="hcp1">target</span>
+      database. The target database is for the next season to be played.</p>
+    <p>4. Enter the <span class="hcp1">year</span> that should be assigned to
+      leagues, teams, and scheduled games that are carried forward. For example,
+      if the season that you just completed used the 2019 season database and
+      the next season to be played is 2020, you want the year set to 2020.</p>
+    <p>If you wish, use the checkbox to migrate salary data as well. If the
+      salaries on the source database were assigned by your league, you probably
+      want to check this box so those salaries will be carried forward to the
+      target database. If the salaries on the source database represent the
+      real-life salaries for those years, you probably want to leave this box
+      unchecked so the target database will contain each player's new real-life
+      salary.</p>
+    <p class="Listing"><span class="hcp1">NOTE</span>: Diamond Mind began
+      supplying real-life salary information with the 1999 Season Database, so
+      most DMB season databases do not have real-life salaries anyway.</p>
+    <p>5. Click <span class="hcp1">OK</span>. You will receive notification
+      when the migration is complete.</p>
+    <div id="topic_footer">
+      <div id="topic_footer_content">
+        Copyright © 2023; by Imagine Sports. All Rights Reserved.
+      </div>
+    </div>
+  </body>
+</html>
