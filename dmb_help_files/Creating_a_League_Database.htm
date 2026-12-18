@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta http-equiv="content-type" content="text/html; charset=utf-8">
+    <title>Creating a League Database</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta content="RoboHelp by eHelp Corporation www.ehelp.com" name="generator">
+    <link href="css/default.css" rel="StyleSheet">
+    <style title="hcp" type="text/css">
+<!--
+font.hcp1 { color:#000000; }
+span.hcp2 { font-weight:bold; }
+span.hcp3 { font-weight:normal; }
+p.hcp4 { margin-left:40px; }
+font.hcp5 { color:#ff0000; }
+span.hcp6 { font-size:8.0pt; }
+span.hcp7 { font-weight:bold; font-size:8.0pt; }
+span.hcp8 { font-weight:normal; font-size:8.0pt; }
+img.hcp9 { border-style:none; }
+-->
+</style>
+  </head>
+  <body>
+    <div id="topic_header">
+      <div id="topic_header_content">
+        <h1>Creating a League Database</h1>
+        <div id="topic_breadcrumb">
+          <a href="Transfers.htm">Transfers</a> ›› </div>
+      </div>
+      <div id="topic_header_nav">
+        <a href="Transfers.htm"><img alt="Parent" src="img/arrow_up.png"></a>
+        <a href="Installing_a_League_Database.htm"><img alt="Previous" src="img/arrow_left.png"></a>
+        <a href="Exporting_Statistics.htm"><img alt="Next" src="img/arrow_right.png"></a>
+      </div>
+      <div class="clear"></div>
+    </div>
+    <p><font class="hcp1" color="#000000">Before using this feature, see <a href="Transfers_Overview.htm">Transfers:
+          Overview</a> for important information about the process of
+        distributing league databases for the purposes of running a DMB league.</font></p>
+    <p><font class="hcp1" color="#000000">At the beginning of a Play Cycle, the
+        Commissioner uses the <span class="hcp2">Export league database</span>
+        command to create a single transfer file that can be sent to the
+        Managers in the league. This transfer file is compressed and has a
+        ".zip" extension. The <span class="hcp2">Create league database </span><span
+          class="hcp3">and </span><span class="hcp2">Install league database</span>
+        commands are used by a Manager to install a league database that was
+        exported by the Commissioner and sent to the Manager.</font></p>
+    <p class="hcp4"><span class="hcp2"><font class="hcp5" color="#FF0000"><span
+            class="hcp6">WARNING</span></font></span><font class="hcp5" color="#FF0000"><span
+          class="hcp7">! </span></font><span class="hcp8">Using </span><span class="hcp7">Install
+        league database</span><span class="hcp8"> overwrites any existing data
+        in the active database. Make sure you have the right database as your
+        active database before using this command.</span></p>
+    <p><font class="hcp1" color="#000000">The first time a Commissioner exports
+        the League Database at the beginning of the season, use the <span class="hcp2">Create
+          league database</span> command to install it. This will create a new
+        DMB database in which to store the League Database for the new season,
+        leaving the contents of your active database alone.</font></p>
+    <p><font class="hcp1" color="#000000">After that, when the Commissioner
+        exports the League Database with the latest results from your league,
+        use the <span class="hcp2">Install league database</span> command to
+        replace the previous version of that league database.</font></p>
+    <p><font class="hcp1" color="#000000"><span class="hcp2">To </span></font><span
+        class="hcp2"><font class="hcp1" color="#000000">create a league
+          database:</font></span></p>
+    <p><font class="hcp1" color="#000000"><span class="hcp3">1. Click </span><span
+          class="hcp2">Transfer </span><span class="hcp3">on the DMB menu bar</span></font><span
+        class="hcp3"><font class="hcp1" color="#000000"> and select </font></span><font
+        class="hcp1" color="#000000"><span class="hcp2">Create league database</span><span
+          class="hcp3">. The following window will appear:</span></font></p>
+    <p><img class="hcp9" src="images/xferlgcreate.gif" style="width:578px; height:339px;"
+        height="339" width="578" border="0"></p>
+    <p><span class="hcp3"><font class="hcp1" color="#000000">2. This window
+          allows you to browse your hard disk to find the transfer file that was
+          sent by the Commissioner. When this window first opens, it shows the
+          files in the folder in which DMB is installed (which will be C:\dmb10
+          for most of you). The image above shows how the window might look if
+          you had used the Look in pulldown to open the folder in which you
+          typically store your email attachments, and then clicked on a the
+          transfer file for the WIBL league.</font></span></p>
+    <p><span class="hcp3"><font class="hcp1" color="#000000">3. Click on the
+          name of the transfer file, then click </font></span><font class="hcp1"
+        color="#000000"><span class="hcp2">Open</span><span class="hcp3">. DMB
+          displays a window allowing you to choose a location and name for th</span></font><span
+        class="hcp3"><font class="hcp1" color="#000000">e new database to be
+          created:</font></span></p>
+    <img src="images/dbcreate.png" alt="" title="Create New Database">
+    <p class="hcp4"><span class="hcp7">NOTE</span><span class="hcp6">: The
+        default location for the new database is the folder where you installed
+        Diamond Mind Baseball. If you would like to create your new database at
+        another location, click on the ellipsis (...) button to open the
+        following screen.</span></p>
+    <img src="images/dbloc.png" alt="" title="Database Location">
+    <p><span class="hcp3"><font class="hcp1" color="#000000">4. When you have
+          chosen a location and name for your new database, click OK to </font></span><font
+        class="hcp1" color="#000000"><span class="hcp3">install it.</span></font></p>
+    <p style="margin-bottom: 0;"><span style="font-style: normal; font-weight: normal;"><font
+          class="hcp1" color="#000000">You will see status bars indicating the
+          progress of the install, and you will be notified when the
+          installation is complete.</font></span>
+    </p>
+    <div id="topic_footer">
+      <div id="topic_footer_content">
+        Copyright © 2023; by Imagine Sports. All Rights Reserved.
+      </div>
+    </div>
+  </body>
+</html>

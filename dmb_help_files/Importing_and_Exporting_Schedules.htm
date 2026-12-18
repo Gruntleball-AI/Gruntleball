@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta http-equiv="content-type" content="text/html; charset=utf-8">
+    <title>Importing and Exporting Schedules</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta content="RoboHelp by eHelp Corporation www.ehelp.com" name="generator">
+    <link href="css/default.css" rel="StyleSheet">
+    <style title="hcp" type="text/css">
+<!--
+font.hcp1 { color:#ff0000; }
+span.hcp2 { font-weight:bold; }
+span.hcp3 { font-size:8.0pt; }
+table.hcp4 { x-border-left:1px table-solid; x-border-top:1px table-solid; x-border-right:1px table-solid; x-border-bottom:1px table-solid; border-collapse:separate; border-spacing:0px; margin-top:14pt; }
+td.hcp5 { x-cell-content-align:TOP; padding-left:2px; padding-top:2px; padding-right:2px; padding-bottom:2px; }
+p.hcp6 { margin-bottom:0; }
+-->
+</style>
+  </head>
+  <body>
+    <div id="topic_header">
+      <div id="topic_header_content">
+        <h1>Importing and Exporting Schedules</h1>
+        <div id="topic_breadcrumb">
+          <a href="Organizer.htm">Organizer</a> ›› <a href="Schedules.htm">Schedules</a>
+          ›› </div>
+      </div>
+      <div id="topic_header_nav">
+        <a href="Schedules.htm"><img alt="Parent" src="img/arrow_up.png"></a>
+        <a href="Schedule_Templates.htm"><img alt="Previous" src="img/arrow_left.png"></a>
+        <a href="Editing_Game_Results.htm"><img alt="Next" src="img/arrow_right.png"></a>
+      </div>
+      <div class="clear"></div>
+    </div>
+    <p>Sometimes it helps to be able to export a DMB schedule, work on it in a
+      database or spreadsheet product, and import the modified schedule back
+      into DMB. Or maybe you have a schedule that you created in another product
+      and would like to use it in DMB. If you can get that schedule into a
+      comma-delimited text file in the format we specify, you can import that
+      schedule.</p>
+    <p>The user interface for importing and exporting schedules is pretty much
+      the same. In both cases, the standard Windows file location window opens,
+      allowing you to find the file you want to import or specify a file name
+      and location where DMB should write the export file.</p>
+    <p style="margin-left: 40px;"><font class="hcp1" color="#FF0000"><span style="font-weight: bold; font-size: 8.0pt;">WARNING</span></font><span
+
+        class="hcp2"><font class="hcp1" color="#FF0000"><span class="hcp3">!</span></font></span><span
+
+        class="hcp3"> If you already have games in the schedule you are working
+        with, importing a schedule will erase the existing games before adding
+        the imported games.</span></p>
+    <h4>Format of the schedule file</h4>
+    <p>An exported schedule file is a plain text file with one scheduled game
+      per line and commas separating the values that describe each game. Here
+      are the first few lines of an exported file:</p>
+    <p>1,4/5/2000,0,11,7,2,0,-1,9<br>
+      2,4/6/2000,0,9,3,2,0,-1,9<br>
+      3,4/6/2000,0,1,5,2,0,-1,9<br>
+      4,4/6/2000,0,6,8,2,0,-1,9<br>
+      5,4/6/2000,0,2,10,2,0,-1,9</p>
+    <p>The first item in each row is a <span class="hcp2">sequence number</span>,
+      starting from 1 and going up to the number of games in the schedule.</p>
+    <p>The second item is the <span class="hcp2">date</span> of the game in a
+      MM/DD/YYYY format.</p>
+    <p>The third item is the <span class="hcp2">game number within the day</span>
+      -- 0 for the only game of the day, 1 for the first game of a
+      double-header, and 2 for the second game of a double-header.</p>
+    <p>The fourth item is the ID of the<span class="hcp2"> visiting team</span>
+      and the fifth is the ID of the <span class="hcp2">home team</span>. You
+      can find team IDs on the Teams tab of the Organizer window.</p>
+    <p>The sixth item is the <span class="hcp2">game type</span>, with the
+      following values:</p>
+    <table class="hcp4" style="width:75%;" wrapperparagraphselector="P" x-use-null-cells=""
+
+      width="75%" cellspacing="0" border="1">
+      <tbody>
+        <tr>
+          <td class="hcp5" style="width:50%;" width="50%" valign="top">
+            <p class="hcp6"><span class="hcp2">Game type code</span></p>
+          </td>
+          <td class="hcp5" style="width:50%;" width="50%" valign="top">
+            <p class="hcp6"><span class="hcp2">Meaning</span></p>
+          </td>
+        </tr>
+        <tr>
+          <td class="hcp5" style="width:50%;" width="50%" valign="top">
+            <p class="hcp6">1</p>
+          </td>
+          <td class="hcp5" style="width:50%;" width="50%" valign="top">
+            <p class="hcp6">Pre-season</p>
+          </td>
+        </tr>
+        <tr>
+          <td class="hcp5" style="width:50%;" width="50%" valign="top">
+            <p class="hcp6">2</p>
+          </td>
+          <td class="hcp5" style="width:50%;" width="50%" valign="top">
+            <p class="hcp6">Regular season</p>
+          </td>
+        </tr>
+        <tr>
+          <td class="hcp5" style="width:50%;" width="50%" valign="top">
+            <p class="hcp6">5</p>
+          </td>
+          <td class="hcp5" style="width:50%;" width="50%" valign="top">
+            <p class="hcp6">Wildcard</p>
+          </td>
+        </tr>
+        <tr>
+          <td class="hcp5" style="width:50%;" width="50%" valign="top">
+            <p class="hcp6">6</p>
+          </td>
+          <td class="hcp5" style="width:50%;" width="50%" valign="top">
+            <p class="hcp6">Divisional series</p>
+          </td>
+        </tr>
+        <tr>
+          <td class="hcp5" style="width:50%;" width="50%" valign="top">
+            <p class="hcp6">7</p>
+          </td>
+          <td class="hcp5" style="width:50%;" width="50%" valign="top">
+            <p class="hcp6">League championship</p>
+          </td>
+        </tr>
+        <tr>
+          <td class="hcp5" style="width:50%;" width="50%" valign="top">
+            <p class="hcp6">8</p>
+          </td>
+          <td class="hcp5" style="width:50%;" width="50%" valign="top">
+            <p class="hcp6">Org championship</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p>In most cases, you should include only pre-season and regular-season
+      games. The post-season codes are meaningless until the regular season has
+      been completed and the matchups are known.</p>
+    <p>The seventh item is the <span class="hcp2">game status</span>, with the
+      following values:</p>
+    <table class="hcp4" style="width:75%;" wrapperparagraphselector="P" x-use-null-cells=""
+
+      width="75%" cellspacing="0" border="1">
+      <tbody>
+        <tr>
+          <td class="hcp5" style="width:50%;" width="50%" valign="top">
+            <p class="hcp6"><span class="hcp2">Game status code</span></p>
+          </td>
+          <td class="hcp5" style="width:50%;" width="50%" valign="top">
+            <p class="hcp6"><span class="hcp2">Meaning</span></p>
+          </td>
+        </tr>
+        <tr>
+          <td class="hcp5" style="width:50%;" width="50%" valign="top">
+            <p class="hcp6">0</p>
+          </td>
+          <td class="hcp5" style="width:50%;" width="50%" valign="top">
+            <p class="hcp6">Unplayed</p>
+          </td>
+        </tr>
+        <tr>
+          <td class="hcp5" style="width:50%;" width="50%" valign="top">
+            <p class="hcp6">1</p>
+          </td>
+          <td class="hcp5" style="width:50%;" width="50%" valign="top">
+            <p class="hcp6">Completed</p>
+          </td>
+        </tr>
+        <tr>
+          <td class="hcp5" style="width:50%;" width="50%" valign="top">
+            <p class="hcp6">4</p>
+          </td>
+          <td class="hcp5" style="width:50%;" width="50%" valign="top">
+            <p class="hcp6">Cancelled</p>
+          </td>
+        </tr>
+        <tr>
+          <td class="hcp5" style="width:50%;" width="50%" valign="top">
+            <p class="hcp6">5</p>
+          </td>
+          <td class="hcp5" style="width:50%;" width="50%" valign="top">
+            <p class="hcp6">In progress</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="hcp6">If you are building a file to import into DMB, you should
+      use only the 0 code. DMB will not let you import a schedule after the
+      season has started.</p>
+    <p class="hcp6">The eighth item is the ID of the <strong>park</strong> the
+      game will be played in. The default value of -1 represents the home team's
+      regular park. You can find park IDs on the Parks tab of the Organizer
+      window.</p>
+    <p class="hcp6">The ninth and last item is the scheduled game length in <strong>innings</strong>.
+      Valid values are five to nine.</p>
+    <div id="topic_footer">
+      <div id="topic_footer_content">
+        Copyright © 2023; by Imagine Sports. All Rights Reserved.
+      </div>
+    </div>
+  </body>
+</html>

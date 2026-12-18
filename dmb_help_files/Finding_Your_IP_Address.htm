@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+<title>Finding Your IP Address</title>
+<meta content="text/html; charset=utf-8" http-equiv="content-type"/>
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta content="RoboHelp by eHelp Corporation www.ehelp.com" name="generator"/>
+<link href="css/default.css" rel="StyleSheet"/><style title="hcp" type="text/css">
+<!--
+span.hcp1 { font-weight:bold; }
+p.hcp2 { margin-left:40px; }
+span.hcp3 { font-weight:bold; font-size:8.0pt; }
+span.hcp4 { font-size:8.0pt; }
+-->
+</style>
+</head>
+<body>
+<div id="topic_header">
+<div id="topic_header_content">
+<h1>Finding Your IP Address</h1>
+<div id="topic_breadcrumb">
+<a href="NetPlay.htm">NetPlay</a> ››
+				</div>
+</div>
+<div id="topic_header_nav">
+<a href="NetPlay.htm"><img alt="Parent" src="img/arrow_up.png"/></a>
+<a href="Preparing_to_Host_a_NetPlay_Session.htm"><img alt="Previous" src="img/arrow_left.png"/></a>
+<a href="Firewalls.htm"><img alt="Next" src="img/arrow_right.png"/></a>
+</div>
+<div class="clear"></div>
+</div>
+<p>An IP address is a number that uniquely identifies your computer among
+ all of the machines on the internet. It is usually displayed as a series
+ of four or six numbers separated by periods.</p>
+<p>If you want to host a NetPlay session, remote users need your IP address
+ to establish a connection. Unfortunately, if your computer has more than
+ one way to connect to the internet, it will have more than one IP address.
+ If so, you might need to experiment a little to determine which IP address
+ to use.</p>
+<p>For example, you may have a network card that connects to a DSL modem,
+ and that network card will have an IP address. You may also have a modem
+ for dial-up access, and that modem will have its own IP address. Furthermore,
+ it's possible that other network adapters are installed on your computer
+ even if you don't use them.</p>
+<p>The most reliable way to find out what IP addresses are known to your
+ computer is to click on the <span class="hcp1">Windows Start</span>
+ menu, click on <span class="hcp1">Run</span>, enter the
+ command <span class="hcp1">IPCONFIG</span>, and press <span class="hcp1">Enter</span>. (IPCONFIG doesn't have to be
+ in capital letters.)</p>
+<p>If you are unable to run the IPCONFIG command from the Run window, try
+ opening the <span class="hcp1">MS-DOS Prompt</span> or <span class="hcp1">Windows Command Prompt</span>. When the window
+ appears, type the command <span class="hcp1">IPCONFIG</span>
+ and press <span class="hcp1">Enter</span>.</p>
+<p>Windows will open a new window that displays a list of all of the installed
+ adapters and their IP addresses. If you have multiple adapters installed,
+ you may need to scroll up the screen to find the first listed adapter.</p>
+<p class="hcp2"><span class="hcp3">N</span><span class="hcp4"><span class="hcp3">OTE</span>:
+ If you cannot scroll from the MS-DOS window, type the </span><span class="hcp3">IPCONFIG</span><span class="hcp4"> command again but add a </span><span class="hcp3">space</span><span class="hcp4"> and then type </span><span class="hcp3">|more</span><span class="hcp4">.</span></p>
+<p>If an adapter is not in use, it may have an IP address of 0.0.0.0, and
+ it can be ignored. If you have more than one adapter with a non-zero IP
+ address, one of them will allow remote users to connect to your computer.
+ It's not always obvious which one, so you may need to experiment a little.</p>
+<p class="hcp2"><span class="hcp3">NOTE</span><span class="hcp4">: IP Addresses can change over time. If you
+ connect to the internet through a modem, chances are you will be assigned
+ a different IP Address each time you connect. If you use a DSL connection,
+ you may have a different IP Address assigned each time you reboot the
+ computer and reestablish the connection to your DSL provider.</span></p>
+<p style="margin-left: 40px; margin-bottom: 0;"><span class="hcp4">As
+ a result, if you regularly host NetPlay sessions, you may need to provide
+ a different IP address to your remote users on different days or even
+ at different times on the same day, depending on your setup and how often
+ you connect and disconnect from your internet provider.</span> </p>
+<div id="topic_footer">
+<div id="topic_footer_content">
+Copyright © 2023; by Imagine Sports. All Rights Reserved.
+</div>
+</div>
+</body>
+</html>

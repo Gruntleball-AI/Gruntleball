@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta http-equiv="content-type" content="text/html; charset=utf-8">
+    <title>Restoring Your Data</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta content="RoboHelp by eHelp Corporation www.ehelp.com" name="generator">
+    <link href="css/default.css" rel="StyleSheet">
+    <style title="hcp" type="text/css">
+<!--
+span.hcp1 { font-weight:bold; }
+span.hcp2 { font-weight:normal; }
+font.hcp3 { color:#ff0000; }
+img.hcp4 { border-style:none; }
+-->
+</style>
+  </head>
+  <body>
+    <div id="topic_header">
+      <div id="topic_header_content">
+        <h1>Restoring Your Data</h1>
+        <div id="topic_breadcrumb">
+          <a href="ManagingDMBDatabases.htm">Managing DMB Databases</a> ›› </div>
+      </div>
+      <div id="topic_header_nav">
+        <a href="ManagingDMBDatabases.htm"><img alt="Parent" src="img/arrow_up.png"></a>
+        <a href="Backing%20Up%20Your%20Data.htm"><img alt="Previous" src="img/arrow_left.png"></a>
+        <a href="Overview%20of%20New%20Items.htm"><img alt="Next" src="img/arrow_right.png"></a>
+      </div>
+      <div class="clear"></div>
+    </div>
+    <p>If you have used DMB's backup feature to save your data, you can easily
+      restore it.</p>
+    <p><span class="hcp1">To restore a backup:</span></p>
+    <p><span class="hcp2">1. Make sure the active database is the one in which
+        you wish to restore the backed up file. If necessary, use the </span><span
+        class="hcp1"><a href="Changing%20the%20Active%20Database.htm">Change
+          active database</a></span><span class="hcp2"> command to activate the
+        database to be restored.</span></p>
+    <p class="Listing"><span class="hcp1"><font class="hcp3" color="#FF0000">WARNING</font></span><font
+        class="hcp3" color="#FF0000"><span class="hcp1">!</span></font><span class="hcp2">
+        When you restore a database, the previously backed-up files are copied
+        into the active database, replacing whatever was there. There is no way
+        to reverse this action, so be sure that you have chosen the correct
+        active database before you use this command.</span></p>
+    <p><span class="hcp2">2. Click </span><span class="hcp1">File </span><span
+        class="hcp2">on the DMB menu bar and select </span><span class="hcp1">Restore</span><span
+        class="hcp2">. The following window will appear:</span></p>
+    <p><img class="hcp4" src="images/restoredb.gif" style="width:578px; height:340px;"
+        height="340" width="578" border="0"></p>
+    <p>If the file is not located in the default location, use the standard
+      Windows navigation features to locate the drive, folder, etc. where you
+      backed up your data. Note that you will only see files with the "zip"
+      extension.</p>
+    <p>3. Click on the file you wish to restore and then click <span class="hcp1">Open</span><span
+        class="hcp2">. DMB extracts each database file from the backup file,
+        decompresses it, and copies it to the folder where the active database
+        is stored. As this is happening, the following window shows a progress
+        report:</span></p>
+    <img src="images/dbrestore.png" alt="" title="Database Decompression Progress">
+    <p style="margin-bottom: 0;">You will be notified when the restoration
+      process is complete. </p>
+    <div id="topic_footer">
+      <div id="topic_footer_content">
+        Copyright © 2023; by Imagine Sports. All Rights Reserved.
+      </div>
+    </div>
+  </body>
+</html>

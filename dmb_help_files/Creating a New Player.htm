@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+<title>Creating a New Player</title>
+<meta content="text/html; charset=utf-8" http-equiv="content-type"/>
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta content="RoboHelp by eHelp Corporation www.ehelp.com" name="generator"/>
+<link href="css/default.css" rel="StyleSheet"/>
+<style title="hcp" type="text/css">
+<!--
+span.hcp1 { font-weight:normal; }
+span.hcp2 { font-weight:bold; }
+p.hcp3 { margin-left:40px; }
+-->
+</style>
+</head>
+<body>
+<div id="topic_header">
+<div id="topic_header_content">
+<h1>Creating a New Player</h1>
+<div id="topic_breadcrumb">
+<a href="Organizer.htm">Organizer</a> ›› <a href="Players.htm">Players</a> ››
+				</div>
+</div>
+<div id="topic_header_nav">
+<a href="Players.htm"><img alt="Parent" src="img/arrow_up.png"/></a>
+<a href="Players_Injury_and_Usage_Info.htm"><img alt="Previous" src="img/arrow_left.png"/></a>
+<a href="Modifying_a_Player.htm"><img alt="Next" src="img/arrow_right.png"/></a>
+</div>
+<div class="clear"></div>
+</div>
+<p><font color="#000000" style="color: #000000;"><span class="hcp1">T</span>he process
+ of creating a player involves a series of forms that allow you to specify
+ some options, enter basic player information, enter statistics, and assign
+ ratings for various baseball skills.</font></p>
+<p><span class="hcp1">To create a new player, click </span><span class="hcp2">View </span><span class="hcp1">on
+ the DMB menu bar and select </span><span class="hcp2">Organizer</span><span class="hcp1">. When the Organizer window appears, select
+ the tab labeled </span><span class="hcp2">Players</span><span class="hcp1">. On the Players tab, click the button labeled
+ </span><span class="hcp2">New</span><span class="hcp1">.
+ This displays the options window.</span></p>
+<h4>Player creation options</h4>
+<p>This form allows you to specify the options that are in effect when
+ creating players. The values you enter here are remembered and re-displayed
+ for the next player you create, saving some time and effort if you are
+ creating a number of players from the same team and using the same source
+ of statistics.</p>
+<p><img border="0" height="447" src="images/newplayer2.gif" style="border: none;
+				float: none;
+				border-style: none;
+				width: 702px;
+				height: 447px;
+				border-style: none;" width="702" x-maintain-ratio="TRUE"/></p>
+<p>1. In the boxes at the top of this screen, select the <span class="hcp2">Era</span>
+ and <span class="hcp2">Park</span> to use for evaluating
+ this player's statistics. All DMB players are created on an era- and park-neutral
+ basis so they can be moved into new eras and ballparks and have their
+ performance automatically adjust to their new surroundings.</p>
+<p>Why is this necessary? Suppose a player hit 25 homers in 500 at bats.
+ By itself, this means almost nothing. If he did this in a huge park during
+ the dead-ball era, it's a tremendous accomplishment. But if he did it
+ in Colorado in 1999, it means he has below-average power. So DMB subtracts
+ the effect of his home park and compares his park-adjusted stats to the
+ norms for his era. The result is a set of park-neutral ratings that indicate
+ how this player performed relative to the norms for his era.</p>
+<p>For both eras and parks, you can choose to use one from the active database
+ or select from DMB's historical era and park databases.</p>
+<p>2. Select the <span class="hcp2">team</span> to which
+ you want to assign the player, leaving the value as &lt;none&gt; if you
+ want the player to be added to the free agent pool.</p>
+<p>3. Select the <span class="hcp2">creation method</span>
+ you wish to use. DMB has two sets of formulas that it can use for creating
+ players. The <span class="hcp2">Left/right</span> option
+ is appropriate when you have the player's actual left/right splits and
+ wish to use them to rate the player. The <span class="hcp2">Overall</span>
+ option is best when you don't have left/right splits or if you prefer
+ to have DMB generate a standard left/right differential for this player.</p>
+<p>If you choose the Overall method, DMB uses historical norms to rate
+ batters to perform better against opposite-handed pitchers. The difference
+ is about 20 batting average points and 30-40 points in slugging average.
+ In other words, a lefty hitter who batted .280 overall would be rated
+ to hit about .287 against righties and .267 against lefties. If that player
+ faces righties about 2/3 of the time, his overall average in his DMB games
+ would be around .280. Similar adjustments are made for right-handed batters
+ and for pitchers.</p>
+<p>This means that the strategy of trying to get favorable left/right matchups
+ in your DMB games is still very important, even if you're using players
+ who were created using the Overall method.</p>
+<p>4. In the lower left are a set of checkboxes that allow you to tell
+ DMB to estimate various statistics for the player you are creating. You
+ can use this feature if you do not have access to accurate statistical
+ data for certain items.</p>
+<p>If, for example, you are creating a batter and do not have any information
+ about the number of times he was hit by a pitch, check the HBP box. If
+ the HBP box was checked, DMB knows that you don't have this piece of information,
+ and when the form for entering batting stats is displayed, the HBP box
+ is grayed out so you cannot enter a value.  When
+ DMB converts those batting statistics into the event tables that determine
+ batting performance, it estimates the number of HBP and uses that value.
+ </p>
+<p>If you know how many times the batter was hit by a pitch, leave the
+ HBP box unchecked.  DMB
+ assumes that you will enter a HBP value when it comes time to do so.  If
+ you enter zero, DMB assumes the player was never hit by a pitch and rates
+ the player accordingly.  In
+ other words, if you don't ask DMB to estimate a statistic for you, zero
+ means zero.</p>
+<p class="hcp3"><span class="hcp2">NOTE</span>:
+  These estimates
+ apply only when you have chosen the <span class="hcp2">Overall</span>
+ method.  If
+ you are using the <span class="hcp2">Left/right</span> method,
+ all of the statistics are required.  If
+ you leave something as zero, it will be treated as zero.  No
+ estimates will be made by DMB, so if you don't know the real values, enter
+ your own estimates.  In
+ other words, if you know that a player had 12 sacrifice bunts overall
+ but you don't know how they were broken down on a left/right basis, make
+ a reasonable estimate.  If
+ the player got about a third of his at bats against left-handed pitching,
+ and you think his sacrifice bunt rate would have been about the same versus
+ both LHP and RHP, enter 4 versus LHP and 8 versus RHP.  Even
+ if this is not exact, you won't be far off, and the player will perform
+ accurately in your DMB games.</p>
+<p>5. Check the box labeled <span class="hcp2">Enter fielding
+ stats</span> if you have fielding statistics for this player and you wish
+ to enter them during the player creation process.  This
+ is optional.  You
+ can always go back and enter fielding stats later.  And
+ because fielding performance in DMB is determined by the defensive ratings
+ you assign, not the fielding stats, you don't need to enter fielding statistics
+ if you don't want to.</p>
+<p>6. Click <span class="hcp2">OK </span><span class="hcp1">to
+ advance to the player creation window.</span></p>
+<h4>Player creation window</h4>
+<p>After you have completed the options form, DMB displays another window
+ that contains a series of forms that you can use to enter basic player
+ information, statistics and ratings. At the bottom of this window, you'll
+ see buttons that allow you to move to the <span class="hcp2">Next</span>
+ form or <span class="hcp2">Back</span> to the previous form.
+ When you are on the last form, the text of the <span class="hcp2">Next</span>
+ button changes to <span class="hcp2">Finish</span>. Click
+ the <span class="hcp2">Finish</span> button to have DMB
+ take the information you have entered, create the player, and add him
+ to the database.</p>
+<p>The series of forms that display in this window depend on the options
+ you selected (left/right versus overall, whether the fielding stats form
+ should be included) and the role (batter, pitcher, dual) of the player.
+ In every case, however, the first form is for entering basic player information.</p>
+<p>The basic information form includes the player's name, role, primary
+ position and birth date, among other things. See <a href="Player_general_info.htm">Players:
+ General Information</a> for a full description of how to complete this
+ form. Click Next to <span class="hcp1">advance to the
+ next form and begin entering player statistics.</span></p>
+<p><span class="hcp1">One or more statistics forms follow
+ the basic information form. Each of these forms includes statistics that
+ must be entered for the DMB player creation formulas to work properly
+ and other statistics that are included only for display and reporting
+ purposes. The required statistics are marked with an asterisk (*). See
+ <a href="Player_Real-life_Statistics.htm">Players: Real-life Statistics</a>
+ for additional information on these forms.</span></p>
+<p class="hcp3"><span style="font-weight: bold; font-size: 8.0pt;">NOTE</span><span style="font-weight: normal; font-size: 8.0pt;">: When you create a pitcher,
+ the first statistical form that appears is for hitting stats.</span></p>
+<p style="margin-bottom: 0;"><span class="hcp1">The last
+ form is always the player ratings form. Because the process of rating
+ players cannot be done strictly by formula and usually requires that you
+ apply some judgment to whatever information you have on the player, DMB
+ does not attempt to create these ratings for you. You can enter whatever
+ ratings you feel are appropriate given everything you know about the player.
+ See <a href="Player_Ratings_overview.htm">Players: Ratings Overview</a>
+ and the related topics for a full description of these ratings.</span>
+</p>
+<div id="topic_footer">
+<div id="topic_footer_content">
+Copyright © 2023; by Imagine Sports. All Rights Reserved.
+</div>
+</div>
+</body>
+</html>
